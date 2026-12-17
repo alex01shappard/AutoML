@@ -1,0 +1,11 @@
+
+groups:
+  - name: catboost_alerts
+    rules:
+      - alert: CatBoostLowF1
+        expr: catboost_f1_score{dataset="current"} < 0.60
+        labels:
+          severity: warning
+        annotations:
+          summary: "CatBoost F1 ниже допустимого уровня"
+          description: "Current F1-score упал ниже 0.60"
