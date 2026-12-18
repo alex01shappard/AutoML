@@ -1,0 +1,16 @@
+{
+    "applied_at": "2026-12-18T10:43:05.367787+00:00",
+    "decision": "KEEP_MODEL_A_IN_PRODUCTION",
+    "models": {
+        "A": {
+            "model_name": "CreditRiskCatBoost",
+            "version": "1",
+            "stage": "Production"
+        },
+        "B": {
+            "model_name": "CreditRiskPyCaret",
+            "version": "1",
+            "stage": "Staging"
+        }
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "experiment_type": "offline_paired_test_set_simulation",
+    "test_samples": 200,
+    "positive_class": 1,
+    "positive_class_description": "Bad credit",
+    "registry": {
+        "tracking_uri": "sqlite:////mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/mlflow_registry.db",
+        "models": {
+            "CreditRiskCatBoost": {
+                "version": 1,
+                "stage": "Production"
+            },
+            "CreditRiskPyCaret": {
+                "version": 1,
+                "stage": "Staging"
+            }
+        }
+    },
+    "models": {
+        "A_CatBoost_baseline": {
+            "accuracy": 0.74,
+            "precision": 0.5588235294117647,
+            "recall": 0.6333333333333333,
+            "f1": 0.59375,
+            "roc_auc": 0.7626190476190476,
+            "confusion_matrix": {
+                "tn": 110,
+                "fp": 30,
+                "fn": 22,
+                "tp": 38
+            },
+            "business_metrics": {
+                "approved_applications": 132,
+                "rejected_applications": 68,
+                "approval_rate": 0.66,
+                "bad_rate_among_approved": 0.16666666666666666,
+                "estimated_cost_units": 12500,
+                "estimated_cost_per_application": 62.5
+            }
+        },
+        "B_PyCaret_candidate": {
+            "accuracy": 0.76,
+            "precision": 0.6153846153846154,
+            "recall": 0.5333333333333333,
+            "f1": 0.5714285714285714,
+            "roc_auc": 0.7745238095238096,
+            "confusion_matrix": {
+                "tn": 120,
+                "fp": 20,
+                "fn": 28,
+                "tp": 32
+            },
+            "business_metrics": {
+                "approved_applications": 148,
+                "rejected_applications": 52,
+                "approval_rate": 0.74,
+                "bad_rate_among_approved": 0.1891891891891892,
+                "estimated_cost_units": 15000,
+                "estimated_cost_per_application": 75.0
+            }
+        }
+    },
+    "statistical_tests": {
+        "mcnemar_exact_test": {
+            "a_wrong_b_correct": 23,
+            "a_correct_b_wrong": 19,
+            "discordant_pairs": 42,
+            "p_value": 0.6439689563703723,
+            "significant_at_0_05": false,
+            "interpretation": "No statistically significant difference in paired errors"
+        },
+        "paired_t_test_log_loss": {
+            "mean_log_loss_a": 0.6744195514652768,
+            "mean_log_loss_b": 0.6053774366881997,
+            "mean_difference_b_minus_a": -0.06904211477707725,
+            "t_statistic": 0.9619507432057787,
+            "p_value": 0.3372417493021085,
+            "significant_at_0_05": false
+        }
+    },
+    "business_assumptions": {
+        "false_negative_cost_units": 500,
+        "false_positive_cost_units": 50,
+        "false_negative_definition": "Bad borrower predicted as good: risky approval",
+        "false_positive_definition": "Good borrower predicted as bad: lost opportunity",
+        "note": "Illustrative cost assumptions for the educational project; they are not measured real-world financial losses."
+    },
+    "promotion_checks": {
+        "model_b_f1_improved": false,
+        "model_b_business_cost_reduced": false,
+        "model_b_paired_errors_significantly_better": false
+    },
+    "decision": "KEEP_MODEL_A_IN_PRODUCTION",
+    "decision_note": "The recommendation is based on the stated educational rule. This is an offline comparison on one shared test set, not a live randomized online A/B experiment."
+}

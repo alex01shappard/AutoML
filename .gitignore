@@ -1,3 +1,13 @@
-﻿**/prometheus_data/
+**/prometheus_data/
 __pycache__/
 .ipynb_checkpoints/
+**/.venv/
+**/venv/
+**/airflow/
+**/mlruns/
+**/catboost_info/
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/logs.log
+*.py[cod]

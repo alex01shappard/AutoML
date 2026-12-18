@@ -1,0 +1,66 @@
+{
+    "model_name": "catboost_retrained",
+    "model_type": "CatBoostClassifier",
+    "training_source": "80% of train + current",
+    "validation_source": "20% holdout from original train",
+    "training_rows": 680,
+    "validation_rows": 120,
+    "test_rows": 200,
+    "features": [
+        "checking_status",
+        "duration",
+        "credit_history",
+        "purpose",
+        "credit_amount",
+        "savings_status",
+        "employment",
+        "installment_commitment",
+        "personal_status",
+        "other_parties",
+        "residence_since",
+        "property_magnitude",
+        "age",
+        "other_payment_plans",
+        "housing",
+        "existing_credits",
+        "job",
+        "num_dependents",
+        "own_telephone",
+        "foreign_worker"
+    ],
+    "categorical_features": [
+        "checking_status",
+        "credit_history",
+        "purpose",
+        "savings_status",
+        "employment",
+        "personal_status",
+        "other_parties",
+        "property_magnitude",
+        "other_payment_plans",
+        "housing",
+        "job",
+        "own_telephone",
+        "foreign_worker"
+    ],
+    "included_current_data": true,
+    "random_state": 42,
+    "best_iteration": 207,
+    "metrics": {
+        "accuracy": 0.775,
+        "precision": 0.6595744680851063,
+        "recall": 0.5166666666666667,
+        "f1": 0.5794392523364486,
+        "roc_auc": 0.7977380952380952,
+        "confusion_matrix": [
+            [
+                124,
+                16
+            ],
+            [
+                29,
+                31
+            ]
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "model": "catboost_baseline",
+    "dataset": "test",
+    "metrics": {
+        "Accuracy": 0.74,
+        "Precision": 0.5588235294117647,
+        "Recall": 0.6333333333333333,
+        "F1-score": 0.59375,
+        "ROC-AUC": 0.7626190476190476
+    },
+    "confusion_matrix": [
+        [
+            110,
+            30
+        ],
+        [
+            22,
+            38
+        ]
+    ]
+}

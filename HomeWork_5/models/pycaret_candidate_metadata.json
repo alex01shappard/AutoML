@@ -1,0 +1,55 @@
+{
+    "model_name": "pycaret_candidate",
+    "model_type": "LGBMClassifier",
+    "automl_framework": "PyCaret",
+    "selection_metric": "F1",
+    "cross_validation": {
+        "strategy": "StratifiedKFold",
+        "folds": 5,
+        "shuffle": true
+    },
+    "training_rows": 600,
+    "test_rows": 200,
+    "features": [
+        "checking_status",
+        "duration",
+        "credit_history",
+        "purpose",
+        "credit_amount",
+        "savings_status",
+        "employment",
+        "installment_commitment",
+        "personal_status",
+        "other_parties",
+        "residence_since",
+        "property_magnitude",
+        "age",
+        "other_payment_plans",
+        "housing",
+        "existing_credits",
+        "job",
+        "num_dependents",
+        "own_telephone",
+        "foreign_worker"
+    ],
+    "random_state": 42,
+    "model_artifact": "/mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/models/pycaret_candidate.pkl",
+    "leaderboard": "/mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/reports/automl_leaderboard.csv",
+    "metrics": {
+        "accuracy": 0.76,
+        "precision": 0.6153846153846154,
+        "recall": 0.5333333333333333,
+        "f1": 0.5714285714285714,
+        "roc_auc": 0.7745833333333332,
+        "confusion_matrix": [
+            [
+                120,
+                20
+            ],
+            [
+                28,
+                32
+            ]
+        ]
+    }
+}

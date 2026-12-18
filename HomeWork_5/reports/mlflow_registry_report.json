@@ -1,0 +1,13 @@
+{
+    "tracking_uri": "sqlite:////mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/mlflow_registry.db",
+    "models": {
+        "CreditRiskCatBoost": {
+            "version": 1,
+            "stage": "Production"
+        },
+        "CreditRiskPyCaret": {
+            "version": 1,
+            "stage": "Staging"
+        }
+    }
+}
