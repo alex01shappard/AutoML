@@ -1,0 +1,890 @@
+[2026-12-22T20:25:07.347+0500] {processor.py:186} INFO - Started process (PID=889) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:25:07.349+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:25:07.351+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:07.351+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:25:07.414+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:25:07.659+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:07.658+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:credit_drift_retraining
+[2026-12-22T20:25:07.745+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:07.744+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:credit_drift_retraining
+[2026-12-22T20:25:07.831+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:07.831+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:credit_drift_retraining
+[2026-12-22T20:25:07.919+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:07.919+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:credit_drift_retraining
+[2026-12-22T20:25:08.006+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.006+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:credit_drift_retraining
+[2026-12-22T20:25:08.074+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.074+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:credit_drift_retraining
+[2026-12-22T20:25:08.125+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.125+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:credit_drift_retraining
+[2026-12-22T20:25:08.126+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.126+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:25:08.140+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.140+0500] {dag.py:3262} INFO - Creating ORM DAG for credit_drift_retraining
+[2026-12-22T20:25:08.157+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:08.157+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-21 00:00:00+00:00, run_after=2026-12-22 00:00:00+00:00
+[2026-12-22T20:25:08.258+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.924 seconds
+[2026-12-22T20:26:42.665+0500] {processor.py:186} INFO - Started process (PID=962) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:26:42.666+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:26:42.668+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:42.668+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:26:42.710+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:26:42.728+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:42.728+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:26:42.745+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:42.745+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-21 00:00:00+00:00, run_after=2026-12-22 00:00:00+00:00
+[2026-12-22T20:26:42.802+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T20:27:33.741+0500] {processor.py:186} INFO - Started process (PID=1005) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:27:33.742+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:27:33.744+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:33.744+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:27:33.787+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:27:33.808+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:33.808+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:27:33.828+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:33.828+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-21 00:00:00+00:00, run_after=2026-12-22 00:00:00+00:00
+[2026-12-22T20:27:33.878+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.147 seconds
+[2026-12-22T20:28:21.215+0500] {processor.py:186} INFO - Started process (PID=1142) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:28:21.216+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:28:21.218+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:21.218+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:28:21.261+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:28:21.279+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:21.279+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:28:21.297+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:21.297+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:28:21.345+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.140 seconds
+[2026-12-22T20:29:06.426+0500] {processor.py:186} INFO - Started process (PID=1291) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:06.427+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:29:06.430+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:06.429+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:06.476+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:06.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:06.496+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:29:06.515+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:06.515+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:29:06.565+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.150 seconds
+[2026-12-22T20:29:43.779+0500] {processor.py:186} INFO - Started process (PID=1322) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:43.780+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:29:43.782+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:43.782+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:43.824+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:29:43.842+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:43.842+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:29:43.859+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:43.859+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:29:43.917+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T20:30:20.727+0500] {processor.py:186} INFO - Started process (PID=1357) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:20.728+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:30:20.730+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:20.730+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:20.775+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:20.796+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:20.796+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:30:20.818+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:20.817+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:30:20.898+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.181 seconds
+[2026-12-22T20:30:54.058+0500] {processor.py:186} INFO - Started process (PID=1387) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:54.059+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:30:54.061+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:54.061+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:54.103+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:30:54.121+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:54.121+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:30:54.140+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:54.140+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:30:54.205+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.157 seconds
+[2026-12-22T20:31:29.650+0500] {processor.py:186} INFO - Started process (PID=1421) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:31:29.651+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:31:29.654+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:29.653+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:31:29.699+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:31:29.720+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:29.719+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:31:29.739+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:29.738+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:31:29.792+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T20:32:06.065+0500] {processor.py:186} INFO - Started process (PID=1452) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:06.066+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:32:06.068+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:06.068+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:06.110+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:06.128+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:06.128+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:32:06.146+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:06.146+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:32:06.218+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T20:32:43.139+0500] {processor.py:186} INFO - Started process (PID=1491) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:43.140+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:32:43.142+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:43.142+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:43.186+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:32:43.204+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:43.204+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:32:43.222+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:43.222+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:32:43.269+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.139 seconds
+[2026-12-22T20:33:20.893+0500] {processor.py:186} INFO - Started process (PID=1529) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:20.894+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:33:20.896+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:20.896+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:20.940+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:20.960+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:20.960+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:33:20.980+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:20.980+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:33:21.029+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T20:33:59.031+0500] {processor.py:186} INFO - Started process (PID=1561) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:59.032+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:33:59.034+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:59.034+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:59.081+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:33:59.101+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:59.101+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:33:59.120+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:59.120+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:33:59.173+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T20:34:38.537+0500] {processor.py:186} INFO - Started process (PID=1598) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:34:38.538+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:34:38.540+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:38.539+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:34:38.586+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:34:38.606+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:38.606+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:34:38.627+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:38.627+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:34:38.683+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.157 seconds
+[2026-12-22T20:35:14.753+0500] {processor.py:186} INFO - Started process (PID=1660) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:14.754+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:35:14.755+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:14.755+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:14.799+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:14.820+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:14.819+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:35:14.839+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:14.839+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:35:14.901+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.158 seconds
+[2026-12-22T20:35:51.007+0500] {processor.py:186} INFO - Started process (PID=1692) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:51.008+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:35:51.010+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:51.009+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:51.051+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:35:51.071+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:51.071+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:35:51.089+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:51.089+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:35:51.145+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.149 seconds
+[2026-12-22T20:36:26.715+0500] {processor.py:186} INFO - Started process (PID=1727) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:36:26.716+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:36:26.719+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:26.718+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:36:26.762+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:36:26.781+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:26.781+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:36:26.799+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:26.799+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:36:26.852+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.147 seconds
+[2026-12-22T20:37:02.062+0500] {processor.py:186} INFO - Started process (PID=1759) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:02.063+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:37:02.065+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:02.065+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:02.111+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:02.131+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:02.131+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:37:02.149+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:02.149+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:37:02.199+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T20:37:37.414+0500] {processor.py:186} INFO - Started process (PID=1802) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:37.415+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:37:37.417+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:37.416+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:37.460+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:37:37.481+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:37.481+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:37:37.502+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:37.502+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:37:37.549+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T20:38:13.413+0500] {processor.py:186} INFO - Started process (PID=1836) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:13.414+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:38:13.416+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:13.416+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:13.459+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:13.479+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:13.479+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:38:13.498+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:13.498+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:38:13.546+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T20:38:54.652+0500] {processor.py:186} INFO - Started process (PID=1894) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:54.653+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:38:54.655+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:54.655+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:54.701+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:38:54.724+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:54.724+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:38:54.744+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:54.744+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:38:54.809+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.168 seconds
+[2026-12-22T20:39:32.429+0500] {processor.py:186} INFO - Started process (PID=1927) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:39:32.430+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:39:32.432+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:32.431+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:39:32.474+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:39:32.493+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:32.493+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:39:32.512+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:32.512+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:39:32.561+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.141 seconds
+[2026-12-22T20:40:07.944+0500] {processor.py:186} INFO - Started process (PID=1969) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:07.945+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:40:07.947+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:07.947+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:07.991+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:08.012+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:08.012+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:40:08.031+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:08.031+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:40:08.094+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T20:40:43.590+0500] {processor.py:186} INFO - Started process (PID=2005) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:43.591+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:40:43.594+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:43.593+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:43.639+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:40:43.661+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:43.661+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:40:43.681+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:43.681+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:40:43.742+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T20:41:18.211+0500] {processor.py:186} INFO - Started process (PID=2165) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:18.212+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:41:18.216+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:18.215+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:18.268+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:18.321+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:18.320+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:41:18.352+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:18.352+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:41:18.407+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.210 seconds
+[2026-12-22T20:41:53.901+0500] {processor.py:186} INFO - Started process (PID=2205) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:53.902+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:41:53.904+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:53.904+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:53.946+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:41:53.964+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:53.964+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:41:53.981+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:53.981+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:41:54.039+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T20:42:28.109+0500] {processor.py:186} INFO - Started process (PID=2241) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:42:28.110+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:42:28.112+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:28.112+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:42:28.155+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:42:28.176+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:28.176+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:42:28.197+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:28.197+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:42:28.247+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.149 seconds
+[2026-12-22T20:43:04.495+0500] {processor.py:186} INFO - Started process (PID=2277) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:04.496+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:43:04.497+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:04.497+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:04.541+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:04.561+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:04.561+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:43:04.581+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:04.580+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:43:04.630+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T20:43:39.444+0500] {processor.py:186} INFO - Started process (PID=2315) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:39.445+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:43:39.447+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:39.447+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:39.493+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:43:39.514+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:39.514+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:43:39.535+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:39.535+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:43:39.583+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.149 seconds
+[2026-12-22T20:44:13.833+0500] {processor.py:186} INFO - Started process (PID=2350) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:13.834+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:44:13.836+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:13.835+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:13.879+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:13.899+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:13.899+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:44:13.918+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:13.917+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:44:13.970+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.147 seconds
+[2026-12-22T20:44:50.488+0500] {processor.py:186} INFO - Started process (PID=2388) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:50.489+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:44:50.491+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:50.491+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:50.535+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:44:50.554+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:50.554+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:44:50.573+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:50.573+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:44:50.625+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T20:45:26.724+0500] {processor.py:186} INFO - Started process (PID=2424) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:45:26.725+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:45:26.727+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:26.727+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:45:26.771+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:45:26.791+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:26.791+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:45:26.809+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:26.809+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:45:26.859+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T20:46:03.075+0500] {processor.py:186} INFO - Started process (PID=2462) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:03.075+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:46:03.077+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:03.077+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:03.120+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:03.138+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:03.138+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:46:03.155+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:03.155+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:46:03.206+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.140 seconds
+[2026-12-22T20:46:39.492+0500] {processor.py:186} INFO - Started process (PID=2494) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:39.493+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:46:39.494+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:39.494+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:39.537+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:46:39.555+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:39.555+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:46:39.572+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:39.572+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:46:39.630+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T20:47:15.444+0500] {processor.py:186} INFO - Started process (PID=2534) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:15.444+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:47:15.446+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:15.446+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:15.490+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:15.510+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:15.509+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:47:15.528+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:15.528+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:47:15.577+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.143 seconds
+[2026-12-22T20:47:49.524+0500] {processor.py:186} INFO - Started process (PID=2576) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:49.525+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:47:49.527+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:49.527+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:49.571+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:47:49.590+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:49.590+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:47:49.609+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:49.609+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:47:49.669+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.155 seconds
+[2026-12-22T20:48:25.075+0500] {processor.py:186} INFO - Started process (PID=2619) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:48:25.076+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:48:25.078+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:25.077+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:48:25.124+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:48:25.145+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:25.145+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:48:25.164+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:25.164+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:48:25.234+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.170 seconds
+[2026-12-22T20:49:01.975+0500] {processor.py:186} INFO - Started process (PID=2655) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:01.975+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:49:01.977+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:01.977+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:02.023+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:02.046+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:02.046+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:49:02.084+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:02.084+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:49:02.143+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.178 seconds
+[2026-12-22T20:49:39.038+0500] {processor.py:186} INFO - Started process (PID=2692) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:39.039+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:49:39.040+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:39.040+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:39.084+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:49:39.104+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:39.104+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:49:39.122+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:39.122+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:49:39.185+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.157 seconds
+[2026-12-22T20:50:17.018+0500] {processor.py:186} INFO - Started process (PID=2729) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:17.019+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:50:17.022+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:17.022+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:17.068+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:17.091+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:17.091+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:50:17.110+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:17.110+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:50:17.160+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.153 seconds
+[2026-12-22T20:50:52.544+0500] {processor.py:186} INFO - Started process (PID=2769) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:52.545+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:50:52.547+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:52.546+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:52.591+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:50:52.611+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:52.611+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:50:52.630+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:52.630+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:50:52.688+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.154 seconds
+[2026-12-22T20:51:28.917+0500] {processor.py:186} INFO - Started process (PID=2808) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:51:28.918+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:51:28.920+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:28.919+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:51:28.966+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:51:28.988+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:28.988+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:51:29.012+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:29.012+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:51:29.068+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.161 seconds
+[2026-12-22T20:52:06.624+0500] {processor.py:186} INFO - Started process (PID=2846) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:06.624+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:52:06.626+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:06.626+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:06.668+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:06.686+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:06.686+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:52:06.704+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:06.704+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:52:06.765+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T20:52:44.445+0500] {processor.py:186} INFO - Started process (PID=2878) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:44.446+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:52:44.448+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:44.447+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:44.490+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:52:44.508+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:44.508+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:52:44.528+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:44.527+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:52:44.577+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.141 seconds
+[2026-12-22T20:53:26.522+0500] {processor.py:186} INFO - Started process (PID=2913) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:53:26.523+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:53:26.525+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:26.524+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:53:26.567+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:53:26.587+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:26.586+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:53:26.605+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:26.605+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:53:26.654+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.142 seconds
+[2026-12-22T20:54:06.169+0500] {processor.py:186} INFO - Started process (PID=2948) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:06.170+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:54:06.172+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:06.172+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:06.215+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:06.234+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:06.234+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:54:06.253+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:06.253+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:54:06.304+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T20:54:42.013+0500] {processor.py:186} INFO - Started process (PID=2980) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:42.014+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:54:42.016+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:42.016+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:42.061+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:54:42.081+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:42.081+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:54:42.101+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:42.101+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:54:42.161+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T20:55:18.004+0500] {processor.py:186} INFO - Started process (PID=3012) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:18.005+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:55:18.007+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:18.007+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:18.052+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:18.072+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:18.072+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:55:18.091+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:18.091+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:55:18.152+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.158 seconds
+[2026-12-22T20:55:53.789+0500] {processor.py:186} INFO - Started process (PID=3043) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:53.790+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:55:53.792+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:53.792+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:53.836+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:55:53.856+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:53.856+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:55:53.875+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:53.875+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:55:53.934+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.156 seconds
+[2026-12-22T20:56:31.005+0500] {processor.py:186} INFO - Started process (PID=3075) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:56:31.005+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:56:31.007+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:31.007+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:56:31.051+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:56:31.073+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:31.073+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:56:31.092+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:31.092+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:56:31.153+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T20:57:07.135+0500] {processor.py:186} INFO - Started process (PID=3107) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:07.136+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:57:07.138+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:07.137+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:07.184+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:07.204+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:07.204+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:57:07.224+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:07.223+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:57:07.286+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T20:57:43.109+0500] {processor.py:186} INFO - Started process (PID=3139) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:43.110+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:57:43.112+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:43.111+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:43.156+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:57:43.177+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:43.177+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:57:43.197+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:43.197+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:57:43.268+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.169 seconds
+[2026-12-22T20:58:20.107+0500] {processor.py:186} INFO - Started process (PID=3171) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:20.108+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:58:20.110+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:20.110+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:20.152+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:20.170+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:20.170+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:58:20.187+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:20.187+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:58:20.249+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T20:58:55.743+0500] {processor.py:186} INFO - Started process (PID=3203) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:55.744+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:58:55.746+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:55.746+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:55.789+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:58:55.807+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:55.807+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:58:55.825+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:55.825+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:58:55.872+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.138 seconds
+[2026-12-22T20:59:32.726+0500] {processor.py:186} INFO - Started process (PID=3235) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:59:32.727+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T20:59:32.729+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:32.729+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:59:32.772+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T20:59:32.791+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:32.791+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:59:32.808+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:32.808+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T20:59:32.858+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.141 seconds
+[2026-12-22T21:00:11.015+0500] {processor.py:186} INFO - Started process (PID=3267) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:11.016+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:00:11.018+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:11.018+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:11.063+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:11.083+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:11.082+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:00:11.103+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:11.103+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:00:11.349+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.344 seconds
+[2026-12-22T21:00:49.870+0500] {processor.py:186} INFO - Started process (PID=3300) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:49.871+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:00:49.873+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:49.873+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:49.918+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:00:49.938+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:49.937+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:00:49.955+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:49.955+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:00:50.007+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T21:01:25.669+0500] {processor.py:186} INFO - Started process (PID=3333) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:01:25.670+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:01:25.672+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:25.671+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:01:25.715+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:01:25.734+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:25.734+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:01:25.753+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:25.752+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:01:25.816+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.156 seconds
+[2026-12-22T21:02:02.843+0500] {processor.py:186} INFO - Started process (PID=3363) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:02.844+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:02:02.846+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:02.846+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:02.888+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:02.906+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:02.906+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:02:02.923+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:02.923+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:02:02.984+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.150 seconds
+[2026-12-22T21:02:41.205+0500] {processor.py:186} INFO - Started process (PID=3398) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:41.206+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:02:41.208+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:41.208+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:41.253+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:02:41.274+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:41.274+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:02:41.294+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:41.294+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:02:41.346+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.150 seconds
+[2026-12-22T21:03:16.612+0500] {processor.py:186} INFO - Started process (PID=3429) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:16.613+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:03:16.615+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:16.615+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:16.658+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:16.678+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:16.678+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:03:16.697+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:16.697+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:03:16.756+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.154 seconds
+[2026-12-22T21:03:53.276+0500] {processor.py:186} INFO - Started process (PID=3461) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:53.277+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:03:53.283+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:53.283+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:53.331+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:03:53.353+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:53.353+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:03:53.372+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:53.372+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:03:53.436+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.171 seconds
+[2026-12-22T21:04:32.846+0500] {processor.py:186} INFO - Started process (PID=3494) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:04:32.847+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:04:32.849+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:32.849+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:04:32.896+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:04:32.916+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:32.916+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:04:32.934+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:32.934+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:04:32.984+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T21:05:08.318+0500] {processor.py:186} INFO - Started process (PID=3527) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:08.318+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:05:08.320+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:08.320+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:08.362+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:08.381+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:08.381+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:05:08.399+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:08.399+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:05:08.461+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.153 seconds
+[2026-12-22T21:05:42.102+0500] {processor.py:186} INFO - Started process (PID=3564) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:42.103+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:05:42.105+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:42.105+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:42.148+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:05:42.168+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:42.168+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:05:42.188+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:42.188+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:05:42.237+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T21:06:16.756+0500] {processor.py:186} INFO - Started process (PID=3622) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:16.757+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:06:16.759+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:16.759+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:16.801+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:16.819+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:16.819+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:06:16.836+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:16.836+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:06:16.882+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.135 seconds
+[2026-12-22T21:06:51.050+0500] {processor.py:186} INFO - Started process (PID=3653) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:51.051+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:06:51.053+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:51.052+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:51.094+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:06:51.111+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:51.111+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:06:51.129+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:51.129+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:06:51.177+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.137 seconds
+[2026-12-22T21:07:24.844+0500] {processor.py:186} INFO - Started process (PID=3685) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:24.845+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:07:24.848+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:24.847+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:24.890+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:24.910+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:24.910+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:07:24.928+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:24.928+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:07:24.989+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.155 seconds
+[2026-12-22T21:07:59.235+0500] {processor.py:186} INFO - Started process (PID=3715) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:59.236+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:07:59.238+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:59.238+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:59.279+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:07:59.298+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:59.297+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:07:59.315+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:59.315+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:07:59.364+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.137 seconds
+[2026-12-22T21:08:35.921+0500] {processor.py:186} INFO - Started process (PID=3747) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:08:35.922+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:08:35.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:35.924+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:08:35.967+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:08:35.987+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:35.986+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:08:36.005+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:36.005+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:08:36.053+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.142 seconds
+[2026-12-22T21:09:13.109+0500] {processor.py:186} INFO - Started process (PID=3779) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:13.110+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:09:13.112+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:13.112+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:13.156+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:13.176+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:13.176+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:09:13.194+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:13.194+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:09:13.242+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.144 seconds
+[2026-12-22T21:09:49.629+0500] {processor.py:186} INFO - Started process (PID=3812) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:49.630+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:09:49.632+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:49.632+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:49.675+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:09:49.695+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:49.695+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:09:49.715+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:49.715+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:09:49.771+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:10:24.632+0500] {processor.py:186} INFO - Started process (PID=3843) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:10:24.633+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:10:24.635+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:24.635+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:10:24.677+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:10:24.696+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:24.696+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:10:24.715+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:24.715+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:10:24.764+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.141 seconds
+[2026-12-22T21:10:59.977+0500] {processor.py:186} INFO - Started process (PID=3875) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:10:59.978+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:10:59.980+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:59.980+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:11:00.024+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:11:00.044+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:00.044+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:11:00.064+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:00.063+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:11:00.129+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T21:11:34.369+0500] {processor.py:186} INFO - Started process (PID=3907) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:11:34.370+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:11:34.372+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:34.372+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:11:34.415+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:11:34.435+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:34.435+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:11:34.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:34.454+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:11:34.512+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:12:08.474+0500] {processor.py:186} INFO - Started process (PID=3937) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:08.475+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:12:08.477+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:08.477+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:08.524+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:08.543+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:08.543+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:12:08.561+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:08.561+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:12:08.624+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T21:12:44.265+0500] {processor.py:186} INFO - Started process (PID=3969) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:44.265+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:12:44.267+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:44.267+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:44.309+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:12:44.327+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:44.327+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:12:44.344+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:44.344+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:12:44.402+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.147 seconds
+[2026-12-22T21:13:19.451+0500] {processor.py:186} INFO - Started process (PID=4001) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:19.452+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:13:19.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:19.454+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:19.496+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:19.514+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:19.513+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:13:19.531+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:19.531+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:13:19.575+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.134 seconds
+[2026-12-22T21:13:56.741+0500] {processor.py:186} INFO - Started process (PID=4032) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:56.742+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:13:56.744+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:56.744+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:56.786+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:13:56.805+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:56.805+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:13:56.823+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:56.823+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:13:56.877+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T21:14:35.896+0500] {processor.py:186} INFO - Started process (PID=4066) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:14:35.897+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:14:35.899+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:35.899+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:14:35.941+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:14:35.959+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:35.959+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:14:35.976+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:35.976+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:14:36.038+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T21:15:13.921+0500] {processor.py:186} INFO - Started process (PID=4098) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:13.922+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:15:13.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:13.923+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:13.966+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:13.986+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:13.986+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:15:14.006+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:14.005+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:15:14.063+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:15:49.233+0500] {processor.py:186} INFO - Started process (PID=4133) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:49.234+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:15:49.236+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:49.235+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:49.279+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:15:49.299+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:49.299+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:15:49.318+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:49.318+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:15:49.364+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.141 seconds
+[2026-12-22T21:16:25.411+0500] {processor.py:186} INFO - Started process (PID=4167) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:16:25.412+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:16:25.414+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:25.414+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:16:25.456+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:16:25.474+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:25.474+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:16:25.492+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:25.491+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:16:25.553+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:17:01.190+0500] {processor.py:186} INFO - Started process (PID=4202) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:01.191+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:17:01.193+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:01.193+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:01.237+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:01.256+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:01.256+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:17:01.275+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:01.275+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:17:01.326+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.146 seconds
+[2026-12-22T21:17:39.522+0500] {processor.py:186} INFO - Started process (PID=4240) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:39.523+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:17:39.525+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:39.525+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:39.567+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:17:39.586+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:39.586+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:17:39.603+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:39.603+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:17:39.666+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.154 seconds
+[2026-12-22T21:18:19.783+0500] {processor.py:186} INFO - Started process (PID=4274) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:19.784+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:18:19.786+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:19.786+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:19.828+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:19.846+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:19.846+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:18:19.865+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:19.864+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:18:19.914+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.142 seconds
+[2026-12-22T21:18:57.455+0500] {processor.py:186} INFO - Started process (PID=4306) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:57.456+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:18:57.458+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:57.458+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:57.503+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:18:57.525+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:57.525+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:18:57.544+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:57.544+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:18:57.608+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T21:19:34.451+0500] {processor.py:186} INFO - Started process (PID=4339) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:19:34.452+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:19:34.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:34.454+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:19:34.496+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:19:34.517+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:34.516+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:19:34.536+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:34.535+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:19:34.596+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.155 seconds
+[2026-12-22T21:20:11.139+0500] {processor.py:186} INFO - Started process (PID=4370) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:11.140+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:20:11.142+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:11.142+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:11.186+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:11.207+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:11.207+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:20:11.226+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:11.226+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:20:11.288+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.160 seconds
+[2026-12-22T21:20:48.301+0500] {processor.py:186} INFO - Started process (PID=4403) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:48.302+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:20:48.304+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:48.304+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:48.348+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:20:48.368+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:48.368+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:20:48.385+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:48.385+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:20:48.429+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.136 seconds
+[2026-12-22T21:21:23.664+0500] {processor.py:186} INFO - Started process (PID=4436) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:23.665+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:21:23.666+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:23.666+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:23.708+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:23.726+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:23.726+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:21:23.744+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:23.744+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:21:23.794+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.140 seconds
+[2026-12-22T21:21:59.645+0500] {processor.py:186} INFO - Started process (PID=4467) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:59.646+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:21:59.648+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:59.648+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:59.693+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:21:59.713+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:59.713+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:21:59.732+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:59.732+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:21:59.783+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.149 seconds
+[2026-12-22T21:22:37.753+0500] {processor.py:186} INFO - Started process (PID=4504) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:22:37.754+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:22:37.756+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:37.756+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:22:37.797+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:22:37.815+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:37.815+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:22:37.832+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:37.832+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:22:37.883+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.139 seconds
+[2026-12-22T21:23:15.095+0500] {processor.py:186} INFO - Started process (PID=4538) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:15.096+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:23:15.098+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:15.098+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:15.140+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:15.159+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:15.159+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:23:15.176+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:15.176+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:23:15.238+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.153 seconds
+[2026-12-22T21:23:50.049+0500] {processor.py:186} INFO - Started process (PID=4569) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:50.050+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:23:50.052+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:50.052+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:50.094+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:23:50.113+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:50.112+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:23:50.130+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:50.130+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:23:50.190+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T21:24:25.576+0500] {processor.py:186} INFO - Started process (PID=4600) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:24:25.577+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:24:25.579+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:25.579+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:24:25.623+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:24:25.644+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:25.643+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:24:25.663+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:25.663+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:24:25.714+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds
+[2026-12-22T21:25:03.127+0500] {processor.py:186} INFO - Started process (PID=4632) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:03.128+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:25:03.130+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:03.130+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:03.173+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:03.191+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:03.191+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:25:03.208+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:03.208+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:25:03.268+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.150 seconds
+[2026-12-22T21:25:39.553+0500] {processor.py:186} INFO - Started process (PID=4665) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:39.554+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:25:39.556+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:39.556+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:39.597+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:25:39.616+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:39.616+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:25:39.634+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:39.634+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:25:39.686+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.142 seconds
+[2026-12-22T21:26:14.771+0500] {processor.py:186} INFO - Started process (PID=4754) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:14.771+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:26:14.773+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:14.773+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:14.815+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:14.833+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:14.833+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:26:14.851+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:14.851+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:26:14.899+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.138 seconds
+[2026-12-22T21:26:51.483+0500] {processor.py:186} INFO - Started process (PID=4903) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:51.484+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:26:51.486+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:51.486+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:51.530+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:26:51.551+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:51.551+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:26:51.570+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:51.570+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:26:51.630+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.157 seconds
+[2026-12-22T21:27:24.409+0500] {processor.py:186} INFO - Started process (PID=4934) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:24.410+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:27:24.411+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:24.411+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:24.454+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:24.474+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:24.474+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:27:24.492+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:24.492+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:27:24.553+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.153 seconds
+[2026-12-22T21:27:58.858+0500] {processor.py:186} INFO - Started process (PID=4964) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:58.859+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:27:58.861+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:58.860+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:58.904+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:27:58.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:58.924+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:27:58.942+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:58.942+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:27:58.991+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.143 seconds
+[2026-12-22T21:28:37.715+0500] {processor.py:186} INFO - Started process (PID=4997) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:28:37.715+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:28:37.717+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:37.717+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:28:37.761+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:28:37.781+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:37.781+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:28:37.800+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:37.800+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:28:37.868+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.163 seconds
+[2026-12-22T21:29:13.952+0500] {processor.py:186} INFO - Started process (PID=5029) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:13.953+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:29:13.955+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:13.955+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:13.998+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:14.018+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:14.018+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:29:14.037+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:14.036+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:29:14.094+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:29:50.428+0500] {processor.py:186} INFO - Started process (PID=5061) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:50.429+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:29:50.432+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:50.431+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:50.475+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:29:50.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:50.495+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:29:50.514+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:50.514+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:29:50.577+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T21:30:27.225+0500] {processor.py:186} INFO - Started process (PID=5093) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:30:27.226+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:30:27.228+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:27.228+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:30:27.271+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:30:27.290+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:27.290+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:30:27.308+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:27.308+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:30:27.358+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.143 seconds
+[2026-12-22T21:31:04.005+0500] {processor.py:186} INFO - Started process (PID=5126) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:04.006+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:31:04.008+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:04.008+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:04.054+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:04.075+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:04.075+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:31:04.094+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:04.094+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:31:04.144+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.149 seconds
+[2026-12-22T21:31:41.629+0500] {processor.py:186} INFO - Started process (PID=5158) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:41.630+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:31:41.632+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:41.632+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:41.674+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:31:41.695+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:41.694+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:31:41.714+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:41.713+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:31:41.771+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T21:32:19.710+0500] {processor.py:186} INFO - Started process (PID=5191) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:19.711+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:32:19.713+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:19.713+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:19.759+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:19.778+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:19.778+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:32:19.797+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:19.797+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:32:19.860+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.159 seconds
+[2026-12-22T21:32:53.520+0500] {processor.py:186} INFO - Started process (PID=5223) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:53.521+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:32:53.523+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:53.523+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:53.564+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:32:53.582+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:53.582+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:32:53.599+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:53.599+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:32:53.643+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.133 seconds
+[2026-12-22T21:33:28.773+0500] {processor.py:186} INFO - Started process (PID=5254) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:33:28.774+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:33:28.776+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:28.776+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:33:28.817+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:33:28.836+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:28.836+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:33:28.854+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:28.854+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:33:28.902+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.139 seconds
+[2026-12-22T21:34:05.199+0500] {processor.py:186} INFO - Started process (PID=5285) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:05.200+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:34:05.203+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:05.202+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:05.249+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:05.270+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:05.270+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:34:05.290+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:05.290+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:34:05.342+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.153 seconds
+[2026-12-22T21:34:46.096+0500] {processor.py:186} INFO - Started process (PID=5318) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:46.097+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:34:46.099+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:46.099+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:46.142+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:34:46.162+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:46.162+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:34:46.182+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:46.181+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:34:46.247+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.160 seconds
+[2026-12-22T21:35:24.019+0500] {processor.py:186} INFO - Started process (PID=5352) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:24.020+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:35:24.022+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:24.022+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:24.067+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:24.088+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:24.088+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:35:24.107+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:24.107+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:35:24.168+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.158 seconds
+[2026-12-22T21:35:59.342+0500] {processor.py:186} INFO - Started process (PID=5384) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:59.343+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:35:59.345+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:59.345+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:59.389+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:35:59.409+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:59.409+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:35:59.430+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:59.430+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:35:59.495+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.162 seconds
+[2026-12-22T21:36:33.984+0500] {processor.py:186} INFO - Started process (PID=5415) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:36:33.985+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:36:33.987+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:33.986+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:36:34.029+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:36:34.047+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:34.047+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:36:34.064+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:34.064+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:36:34.131+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.157 seconds
+[2026-12-22T21:37:13.945+0500] {processor.py:186} INFO - Started process (PID=5474) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:13.946+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:37:13.948+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:13.948+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:13.991+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:14.009+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:14.009+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:37:14.027+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:14.027+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:37:14.087+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.151 seconds
+[2026-12-22T21:37:51.252+0500] {processor.py:186} INFO - Started process (PID=5508) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:51.253+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:37:51.255+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:51.255+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:51.296+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:37:51.314+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:51.314+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:37:51.331+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:51.331+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:37:51.380+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.137 seconds
+[2026-12-22T21:38:25.577+0500] {processor.py:186} INFO - Started process (PID=5539) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:38:25.578+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:38:25.580+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:25.580+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:38:25.621+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:38:25.639+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:25.639+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:38:25.657+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:25.656+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:38:25.706+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.138 seconds
+[2026-12-22T21:39:01.864+0500] {processor.py:186} INFO - Started process (PID=5570) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:01.865+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:39:01.868+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:01.868+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:01.911+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:01.931+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:01.931+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:39:01.950+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:01.949+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:39:01.996+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.142 seconds
+[2026-12-22T21:39:37.513+0500] {processor.py:186} INFO - Started process (PID=5603) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:37.514+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:39:37.516+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:37.515+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:37.558+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:39:37.579+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:37.579+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:39:37.598+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:37.598+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:39:37.655+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.152 seconds
+[2026-12-22T21:40:12.377+0500] {processor.py:186} INFO - Started process (PID=5633) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:12.378+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:40:12.380+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:12.380+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:12.425+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:12.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:12.454+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:40:12.473+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:12.473+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:40:12.533+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.166 seconds
+[2026-12-22T21:40:49.550+0500] {processor.py:186} INFO - Started process (PID=5666) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:49.551+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:40:49.553+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:49.553+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:49.595+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:40:49.615+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:49.615+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:40:49.634+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:49.634+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:40:49.697+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.156 seconds
+[2026-12-22T21:41:26.138+0500] {processor.py:186} INFO - Started process (PID=5698) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:41:26.139+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:41:26.141+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:26.141+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:41:26.186+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:41:26.207+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:26.207+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:41:26.228+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:26.228+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:41:26.287+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.158 seconds
+[2026-12-22T21:42:03.905+0500] {processor.py:186} INFO - Started process (PID=5730) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:03.906+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:42:03.908+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:03.908+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:03.952+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:03.974+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:03.974+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:42:03.996+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:03.996+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:42:04.058+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.164 seconds
+[2026-12-22T21:42:41.219+0500] {processor.py:186} INFO - Started process (PID=5764) to work on /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:41.220+0500] {processor.py:914} INFO - Processing file /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py for tasks to queue
+[2026-12-22T21:42:41.222+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:41.222+0500] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:41.264+0500] {processor.py:925} INFO - DAG(s) 'credit_drift_retraining' retrieved from /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py
+[2026-12-22T21:42:41.283+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:41.283+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:42:41.301+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:41.301+0500] {dag.py:4180} INFO - Setting next_dagrun for credit_drift_retraining to 2026-12-22 00:00:00+00:00, run_after=2026-12-23 00:00:00+00:00
+[2026-12-22T21:42:41.359+0500] {processor.py:208} INFO - Processing /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/dags/credit_drift_retraining.py took 0.148 seconds

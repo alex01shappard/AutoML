@@ -1,0 +1,449 @@
+[2026-12-22T20:25:41.264+0500] {processor.py:186} INFO - Started process (PID=916) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:25:41.265+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:25:41.267+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.267+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:25:41.279+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:25:41.419+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.418+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_sla_dag
+[2026-12-22T20:25:41.466+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.466+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_sla_dag
+[2026-12-22T20:25:41.509+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.508+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:example_sla_dag
+[2026-12-22T20:25:41.598+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.598+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_sla_dag
+[2026-12-22T20:25:41.641+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.641+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_sla_dag
+[2026-12-22T20:25:41.684+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.684+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_sla_dag
+[2026-12-22T20:25:41.728+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.728+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_sla_dag
+[2026-12-22T20:25:41.729+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.729+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:25:41.743+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.743+0500] {dag.py:3262} INFO - Creating ORM DAG for example_sla_dag
+[2026-12-22T20:25:41.752+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:41.752+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:22:00+00:00, run_after=2026-12-22 15:24:00+00:00
+[2026-12-22T20:25:41.812+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.557 seconds
+[2026-12-22T20:27:10.799+0500] {processor.py:186} INFO - Started process (PID=985) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:27:10.800+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:27:10.802+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:10.802+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:27:10.810+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:27:10.830+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:10.830+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:27:10.850+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:10.850+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:24:00+00:00, run_after=2026-12-22 15:26:00+00:00
+[2026-12-22T20:27:10.906+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.117 seconds
+[2026-12-22T20:28:43.584+0500] {processor.py:186} INFO - Started process (PID=1263) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:28:43.585+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:28:43.587+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:43.587+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:28:43.596+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:28:43.616+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:43.616+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:28:43.635+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:43.635+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:26:00+00:00, run_after=2026-12-22 15:28:00+00:00
+[2026-12-22T20:28:43.692+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.118 seconds
+[2026-12-22T20:29:59.693+0500] {processor.py:186} INFO - Started process (PID=1337) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:29:59.694+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:29:59.697+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:59.696+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:29:59.706+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:29:59.725+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:59.725+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:29:59.743+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:59.743+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:26:00+00:00, run_after=2026-12-22 15:28:00+00:00
+[2026-12-22T20:29:59.795+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T20:31:07.125+0500] {processor.py:186} INFO - Started process (PID=1401) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:31:07.126+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:31:07.128+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:07.128+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:31:07.136+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:31:07.154+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:07.154+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:31:07.171+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:07.171+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:28:00+00:00, run_after=2026-12-22 15:30:00+00:00
+[2026-12-22T20:31:07.224+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.108 seconds
+[2026-12-22T20:32:19.501+0500] {processor.py:186} INFO - Started process (PID=1465) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:32:19.502+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:32:19.504+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:19.503+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:32:19.511+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:32:19.529+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:19.529+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:32:19.546+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:19.546+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:30:00+00:00, run_after=2026-12-22 15:32:00+00:00
+[2026-12-22T20:32:19.607+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.115 seconds
+[2026-12-22T20:33:33.606+0500] {processor.py:186} INFO - Started process (PID=1541) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:33:33.607+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:33:33.609+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:33.609+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:33:33.618+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:33:33.637+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:33.637+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:33:33.657+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:33.656+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:30:00+00:00, run_after=2026-12-22 15:32:00+00:00
+[2026-12-22T20:33:33.718+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.123 seconds
+[2026-12-22T20:34:52.403+0500] {processor.py:186} INFO - Started process (PID=1637) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:34:52.404+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:34:52.406+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:52.406+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:34:52.413+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:34:52.431+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:52.431+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:34:52.448+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:52.448+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:32:00+00:00, run_after=2026-12-22 15:34:00+00:00
+[2026-12-22T20:34:52.497+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.104 seconds
+[2026-12-22T20:36:04.465+0500] {processor.py:186} INFO - Started process (PID=1704) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:36:04.466+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:36:04.468+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:04.468+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:36:04.476+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:36:04.494+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:04.494+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:36:04.512+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:04.512+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:34:00+00:00, run_after=2026-12-22 15:36:00+00:00
+[2026-12-22T20:36:04.562+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2026-12-22T20:37:15.026+0500] {processor.py:186} INFO - Started process (PID=1774) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:37:15.027+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:37:15.029+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:15.029+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:37:15.040+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:37:15.060+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:15.060+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:37:15.081+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:15.081+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:34:00+00:00, run_after=2026-12-22 15:36:00+00:00
+[2026-12-22T20:37:15.150+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.135 seconds
+[2026-12-22T20:38:30.233+0500] {processor.py:186} INFO - Started process (PID=1850) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:38:30.234+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:38:30.236+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:30.236+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:38:30.244+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:38:30.262+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:30.262+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:38:30.280+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:30.280+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:36:00+00:00, run_after=2026-12-22 15:38:00+00:00
+[2026-12-22T20:38:30.341+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.119 seconds
+[2026-12-22T20:39:44.393+0500] {processor.py:186} INFO - Started process (PID=1948) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:39:44.394+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:39:44.395+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:44.395+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:39:44.404+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:39:44.424+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:44.424+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:39:44.444+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:44.444+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:36:00+00:00, run_after=2026-12-22 15:38:00+00:00
+[2026-12-22T20:39:44.506+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.124 seconds
+[2026-12-22T20:40:55.123+0500] {processor.py:186} INFO - Started process (PID=2016) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:40:55.124+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:40:55.126+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:55.126+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:40:55.134+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:40:55.153+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:55.153+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:40:55.175+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:55.175+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:38:00+00:00, run_after=2026-12-22 15:40:00+00:00
+[2026-12-22T20:40:55.245+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.133 seconds
+[2026-12-22T20:42:05.783+0500] {processor.py:186} INFO - Started process (PID=2218) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:42:05.784+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:42:05.786+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:05.786+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:42:05.796+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:42:05.815+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:05.815+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:42:05.833+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:05.833+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:40:00+00:00, run_after=2026-12-22 15:42:00+00:00
+[2026-12-22T20:42:05.883+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.110 seconds
+[2026-12-22T20:43:16.117+0500] {processor.py:186} INFO - Started process (PID=2291) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:43:16.118+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:43:16.120+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:16.120+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:43:16.128+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:43:16.146+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:16.146+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:43:16.164+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:16.164+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:40:00+00:00, run_after=2026-12-22 15:42:00+00:00
+[2026-12-22T20:43:16.219+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T20:44:28.011+0500] {processor.py:186} INFO - Started process (PID=2364) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:44:28.012+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:44:28.014+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:28.013+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:44:28.021+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:44:28.038+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:28.038+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:44:28.055+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:28.055+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:42:00+00:00, run_after=2026-12-22 15:44:00+00:00
+[2026-12-22T20:44:28.104+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.103 seconds
+[2026-12-22T20:45:40.486+0500] {processor.py:186} INFO - Started process (PID=2436) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:45:40.487+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:45:40.488+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:40.488+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:45:40.496+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:45:40.513+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:40.513+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:45:40.530+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:40.530+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:42:00+00:00, run_after=2026-12-22 15:44:00+00:00
+[2026-12-22T20:45:40.576+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.099 seconds
+[2026-12-22T20:46:53.829+0500] {processor.py:186} INFO - Started process (PID=2508) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:46:53.830+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:46:53.833+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:53.832+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:46:53.842+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:46:53.861+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:53.861+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:46:53.879+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:53.879+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:44:00+00:00, run_after=2026-12-22 15:46:00+00:00
+[2026-12-22T20:46:53.929+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.110 seconds
+[2026-12-22T20:48:02.579+0500] {processor.py:186} INFO - Started process (PID=2597) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:48:02.580+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:48:02.582+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:02.582+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:48:02.590+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:48:02.607+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:02.607+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:48:02.624+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:02.624+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:46:00+00:00, run_after=2026-12-22 15:48:00+00:00
+[2026-12-22T20:48:02.684+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.115 seconds
+[2026-12-22T20:49:15.473+0500] {processor.py:186} INFO - Started process (PID=2672) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:49:15.475+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:49:15.477+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:15.476+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:49:15.485+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:49:15.505+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:15.505+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:49:15.523+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:15.523+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:46:00+00:00, run_after=2026-12-22 15:48:00+00:00
+[2026-12-22T20:49:15.570+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2026-12-22T20:50:30.154+0500] {processor.py:186} INFO - Started process (PID=2741) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:50:30.155+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:50:30.157+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:30.157+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:50:30.165+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:50:30.183+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:30.183+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:50:30.201+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:30.201+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:48:00+00:00, run_after=2026-12-22 15:50:00+00:00
+[2026-12-22T20:50:30.253+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.109 seconds
+[2026-12-22T20:51:43.038+0500] {processor.py:186} INFO - Started process (PID=2824) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:51:43.038+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:51:43.040+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:43.040+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:51:43.048+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:51:43.067+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:43.067+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:51:43.086+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:43.086+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:48:00+00:00, run_after=2026-12-22 15:50:00+00:00
+[2026-12-22T20:51:43.141+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T20:53:00.952+0500] {processor.py:186} INFO - Started process (PID=2891) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:53:00.953+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:53:00.955+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:00.954+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:53:00.962+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:53:00.982+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:00.982+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:53:01.001+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:01.000+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:50:00+00:00, run_after=2026-12-22 15:52:00+00:00
+[2026-12-22T20:53:01.049+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2026-12-22T20:54:19.470+0500] {processor.py:186} INFO - Started process (PID=2960) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:54:19.471+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:54:19.473+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:19.473+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:54:19.483+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:54:19.509+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:19.509+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:54:19.533+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:19.533+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:52:00+00:00, run_after=2026-12-22 15:54:00+00:00
+[2026-12-22T20:54:19.605+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.146 seconds
+[2026-12-22T20:55:30.313+0500] {processor.py:186} INFO - Started process (PID=3023) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:55:30.314+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:55:30.316+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:30.316+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:55:30.324+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:55:30.342+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:30.342+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:55:30.359+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:30.359+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:52:00+00:00, run_after=2026-12-22 15:54:00+00:00
+[2026-12-22T20:55:30.408+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.105 seconds
+[2026-12-22T20:56:44.640+0500] {processor.py:186} INFO - Started process (PID=3087) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:56:44.641+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:56:44.643+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:44.643+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:56:44.650+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:56:44.667+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:44.667+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:56:44.684+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:44.684+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:54:00+00:00, run_after=2026-12-22 15:56:00+00:00
+[2026-12-22T20:56:44.744+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.114 seconds
+[2026-12-22T20:57:57.886+0500] {processor.py:186} INFO - Started process (PID=3151) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:57:57.887+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:57:57.889+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:57.889+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:57:57.897+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:57:57.919+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:57.919+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:57:57.936+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:57.936+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:54:00+00:00, run_after=2026-12-22 15:56:00+00:00
+[2026-12-22T20:57:57.988+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.112 seconds
+[2026-12-22T20:59:10.818+0500] {processor.py:186} INFO - Started process (PID=3215) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:59:10.819+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T20:59:10.821+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:10.821+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:59:10.830+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T20:59:10.850+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:10.849+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:59:10.868+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:10.868+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:56:00+00:00, run_after=2026-12-22 15:58:00+00:00
+[2026-12-22T20:59:10.915+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2026-12-22T21:00:26.643+0500] {processor.py:186} INFO - Started process (PID=3280) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:00:26.644+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:00:26.646+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:26.645+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:00:26.654+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:00:26.673+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:26.673+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:00:26.692+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:26.692+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:58:00+00:00, run_after=2026-12-22 16:00:00+00:00
+[2026-12-22T21:00:26.753+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.120 seconds
+[2026-12-22T21:01:37.193+0500] {processor.py:186} INFO - Started process (PID=3343) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:01:37.194+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:01:37.196+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:37.196+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:01:37.204+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:01:37.221+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:37.221+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:01:37.238+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:37.238+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 15:58:00+00:00, run_after=2026-12-22 16:00:00+00:00
+[2026-12-22T21:01:37.296+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T21:02:54.107+0500] {processor.py:186} INFO - Started process (PID=3409) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:02:54.108+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:02:54.111+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:54.110+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:02:54.120+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:02:54.140+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:54.140+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:02:54.159+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:54.159+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:00:00+00:00, run_after=2026-12-22 16:02:00+00:00
+[2026-12-22T21:02:54.209+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.111 seconds
+[2026-12-22T21:04:09.765+0500] {processor.py:186} INFO - Started process (PID=3474) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:04:09.766+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:04:09.767+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:09.767+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:04:09.775+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:04:09.792+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:09.792+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:04:09.809+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:09.809+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:02:00+00:00, run_after=2026-12-22 16:04:00+00:00
+[2026-12-22T21:04:09.871+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.116 seconds
+[2026-12-22T21:05:20.517+0500] {processor.py:186} INFO - Started process (PID=3539) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:05:20.518+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:05:20.521+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:20.520+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:05:20.530+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:05:20.549+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:20.549+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:05:20.567+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:20.567+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:02:00+00:00, run_after=2026-12-22 16:04:00+00:00
+[2026-12-22T21:05:20.625+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.119 seconds
+[2026-12-22T21:06:28.618+0500] {processor.py:186} INFO - Started process (PID=3633) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:06:28.619+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:06:28.620+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:28.620+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:06:28.628+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:06:28.645+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:28.645+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:06:28.662+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:28.662+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:04:00+00:00, run_after=2026-12-22 16:06:00+00:00
+[2026-12-22T21:06:28.743+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.134 seconds
+[2026-12-22T21:07:36.456+0500] {processor.py:186} INFO - Started process (PID=3695) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:07:36.457+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:07:36.460+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:36.459+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:07:36.469+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:07:36.488+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:36.488+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:07:36.506+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:36.506+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:04:00+00:00, run_after=2026-12-22 16:06:00+00:00
+[2026-12-22T21:07:36.553+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.108 seconds
+[2026-12-22T21:08:49.468+0500] {processor.py:186} INFO - Started process (PID=3759) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:08:49.469+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:08:49.471+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:49.471+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:08:49.481+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:08:49.507+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:49.507+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:08:49.531+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:49.531+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:06:00+00:00, run_after=2026-12-22 16:08:00+00:00
+[2026-12-22T21:08:49.597+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.140 seconds
+[2026-12-22T21:10:02.324+0500] {processor.py:186} INFO - Started process (PID=3823) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:10:02.325+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:10:02.327+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:02.326+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:10:02.334+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:10:02.351+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:02.351+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:10:02.369+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:02.369+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:08:00+00:00, run_after=2026-12-22 16:10:00+00:00
+[2026-12-22T21:10:02.418+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.103 seconds
+[2026-12-22T21:11:13.398+0500] {processor.py:186} INFO - Started process (PID=3887) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:11:13.399+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:11:13.400+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:13.400+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:11:13.408+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:11:13.425+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:13.425+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:11:13.442+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:13.442+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:08:00+00:00, run_after=2026-12-22 16:10:00+00:00
+[2026-12-22T21:11:13.490+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.102 seconds
+[2026-12-22T21:12:21.524+0500] {processor.py:186} INFO - Started process (PID=3949) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:12:21.525+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:12:21.527+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:21.527+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:12:21.535+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:12:21.552+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:21.552+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:12:21.569+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:21.569+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:10:00+00:00, run_after=2026-12-22 16:12:00+00:00
+[2026-12-22T21:12:21.617+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.102 seconds
+[2026-12-22T21:13:31.388+0500] {processor.py:186} INFO - Started process (PID=4012) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:13:31.389+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:13:31.391+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:31.391+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:13:31.398+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:13:31.415+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:31.415+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:13:31.432+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:31.432+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:10:00+00:00, run_after=2026-12-22 16:12:00+00:00
+[2026-12-22T21:13:31.478+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.099 seconds
+[2026-12-22T21:14:50.119+0500] {processor.py:186} INFO - Started process (PID=4078) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:14:50.120+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:14:50.121+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:50.121+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:14:50.129+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:14:50.146+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:50.146+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:14:50.163+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:50.163+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:12:00+00:00, run_after=2026-12-22 16:14:00+00:00
+[2026-12-22T21:14:50.212+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.104 seconds
+[2026-12-22T21:16:02.837+0500] {processor.py:186} INFO - Started process (PID=4147) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:16:02.838+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:16:02.840+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:02.840+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:16:02.847+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:16:02.865+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:02.865+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:16:02.882+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:02.882+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:14:00+00:00, run_after=2026-12-22 16:16:00+00:00
+[2026-12-22T21:16:02.932+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.104 seconds
+[2026-12-22T21:17:14.213+0500] {processor.py:186} INFO - Started process (PID=4220) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:17:14.214+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:17:14.216+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:14.216+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:17:14.223+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:17:14.241+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:14.241+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:17:14.259+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:14.259+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:14:00+00:00, run_after=2026-12-22 16:16:00+00:00
+[2026-12-22T21:17:14.317+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T21:18:33.068+0500] {processor.py:186} INFO - Started process (PID=4286) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:18:33.069+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:18:33.071+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:33.071+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:18:33.080+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:18:33.099+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:33.099+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:18:33.119+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:33.119+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:16:00+00:00, run_after=2026-12-22 16:18:00+00:00
+[2026-12-22T21:18:33.164+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.106 seconds
+[2026-12-22T21:19:47.452+0500] {processor.py:186} INFO - Started process (PID=4350) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:19:47.453+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:19:47.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:47.454+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:19:47.462+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:19:47.480+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:47.479+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:19:47.497+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:47.497+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:16:00+00:00, run_after=2026-12-22 16:18:00+00:00
+[2026-12-22T21:19:47.551+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.109 seconds
+[2026-12-22T21:21:02.485+0500] {processor.py:186} INFO - Started process (PID=4416) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:21:02.486+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:21:02.488+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:02.488+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:21:02.495+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:21:02.513+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:02.513+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:21:02.531+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:02.531+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:18:00+00:00, run_after=2026-12-22 16:20:00+00:00
+[2026-12-22T21:21:02.576+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.100 seconds
+[2026-12-22T21:22:13.353+0500] {processor.py:186} INFO - Started process (PID=4484) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:22:13.354+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:22:13.356+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:13.355+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:22:13.364+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:22:13.383+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:13.383+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:22:13.403+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:13.403+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:20:00+00:00, run_after=2026-12-22 16:22:00+00:00
+[2026-12-22T21:22:13.471+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.128 seconds
+[2026-12-22T21:23:26.506+0500] {processor.py:186} INFO - Started process (PID=4549) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:23:26.508+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:23:26.510+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:26.510+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:23:26.519+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:23:26.539+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:26.539+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:23:26.558+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:26.558+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:20:00+00:00, run_after=2026-12-22 16:22:00+00:00
+[2026-12-22T21:23:26.606+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.112 seconds
+[2026-12-22T21:24:39.579+0500] {processor.py:186} INFO - Started process (PID=4612) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:24:39.580+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:24:39.582+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:39.582+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:24:39.590+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:24:39.608+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:39.608+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:24:39.627+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:39.627+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:22:00+00:00, run_after=2026-12-22 16:24:00+00:00
+[2026-12-22T21:24:39.679+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.110 seconds
+[2026-12-22T21:25:51.318+0500] {processor.py:186} INFO - Started process (PID=4734) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:25:51.319+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:25:51.321+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:51.321+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:25:51.328+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:25:51.346+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:51.345+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:25:51.363+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:51.363+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:22:00+00:00, run_after=2026-12-22 16:24:00+00:00
+[2026-12-22T21:25:51.421+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.113 seconds
+[2026-12-22T21:27:03.564+0500] {processor.py:186} INFO - Started process (PID=4914) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:27:03.565+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:27:03.567+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:03.567+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:27:03.574+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:27:03.592+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:03.592+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:27:03.609+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:03.609+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:24:00+00:00, run_after=2026-12-22 16:26:00+00:00
+[2026-12-22T21:27:03.658+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.103 seconds
+[2026-12-22T21:28:15.433+0500] {processor.py:186} INFO - Started process (PID=4977) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:28:15.434+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:28:15.436+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:15.436+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:28:15.443+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:28:15.461+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:15.461+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:28:15.478+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:15.478+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:26:00+00:00, run_after=2026-12-22 16:28:00+00:00
+[2026-12-22T21:28:15.542+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.118 seconds
+[2026-12-22T21:29:27.260+0500] {processor.py:186} INFO - Started process (PID=5041) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:29:27.261+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:29:27.263+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:27.263+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:29:27.270+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:29:27.288+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:27.288+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:29:27.308+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:27.308+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:26:00+00:00, run_after=2026-12-22 16:28:00+00:00
+[2026-12-22T21:29:27.358+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.107 seconds
+[2026-12-22T21:30:41.613+0500] {processor.py:186} INFO - Started process (PID=5105) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:30:41.613+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:30:41.615+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:41.615+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:30:41.623+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:30:41.640+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:41.640+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:30:41.660+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:41.659+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:28:00+00:00, run_after=2026-12-22 16:30:00+00:00
+[2026-12-22T21:30:41.719+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.115 seconds
+[2026-12-22T21:31:57.085+0500] {processor.py:186} INFO - Started process (PID=5171) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:31:57.086+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:31:57.088+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:57.088+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:31:57.095+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:31:57.113+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:57.113+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:31:57.130+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:57.130+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:28:00+00:00, run_after=2026-12-22 16:30:00+00:00
+[2026-12-22T21:31:57.188+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.112 seconds
+[2026-12-22T21:33:06.564+0500] {processor.py:186} INFO - Started process (PID=5234) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:33:06.565+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:33:06.567+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:06.566+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:33:06.574+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:33:06.591+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:06.591+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:33:06.608+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:06.608+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:30:00+00:00, run_after=2026-12-22 16:32:00+00:00
+[2026-12-22T21:33:06.656+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.101 seconds
+[2026-12-22T21:34:21.776+0500] {processor.py:186} INFO - Started process (PID=5298) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:34:21.776+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:34:21.778+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:21.778+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:34:21.786+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:34:21.804+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:21.803+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:34:21.821+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:21.821+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:32:00+00:00, run_after=2026-12-22 16:34:00+00:00
+[2026-12-22T21:34:21.870+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.104 seconds
+[2026-12-22T21:35:36.155+0500] {processor.py:186} INFO - Started process (PID=5364) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:35:36.156+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:35:36.158+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:36.158+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:35:36.166+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:35:36.184+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:36.184+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:35:36.202+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:36.202+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:32:00+00:00, run_after=2026-12-22 16:34:00+00:00
+[2026-12-22T21:35:36.268+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.123 seconds
+[2026-12-22T21:36:49.304+0500] {processor.py:186} INFO - Started process (PID=5427) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:36:49.305+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:36:49.306+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:49.306+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:36:49.314+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:36:49.332+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:49.332+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:36:49.350+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:49.350+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:34:00+00:00, run_after=2026-12-22 16:36:00+00:00
+[2026-12-22T21:36:49.405+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.111 seconds
+[2026-12-22T21:38:03.312+0500] {processor.py:186} INFO - Started process (PID=5519) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:38:03.313+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:38:03.315+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:03.315+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:38:03.322+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:38:03.340+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:03.340+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:38:03.358+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:03.358+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:36:00+00:00, run_after=2026-12-22 16:38:00+00:00
+[2026-12-22T21:38:03.409+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.105 seconds
+[2026-12-22T21:39:15.382+0500] {processor.py:186} INFO - Started process (PID=5583) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:39:15.383+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:39:15.384+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:15.384+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:39:15.392+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:39:15.409+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:15.409+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:39:15.426+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:15.426+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:36:00+00:00, run_after=2026-12-22 16:38:00+00:00
+[2026-12-22T21:39:15.483+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.110 seconds
+[2026-12-22T21:40:26.065+0500] {processor.py:186} INFO - Started process (PID=5646) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:40:26.066+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:40:26.067+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:26.067+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:40:26.075+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:40:26.092+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:26.092+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:40:26.109+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:26.109+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:38:00+00:00, run_after=2026-12-22 16:40:00+00:00
+[2026-12-22T21:40:26.153+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.097 seconds
+[2026-12-22T21:41:39.299+0500] {processor.py:186} INFO - Started process (PID=5709) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:41:39.300+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-12-22T21:41:39.302+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:39.302+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:41:39.310+0500] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-12-22T21:41:39.327+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:39.327+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:41:39.344+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:39.344+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-12-22 16:38:00+00:00, run_after=2026-12-22 16:40:00+00:00
+[2026-12-22T21:41:39.391+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.101 seconds

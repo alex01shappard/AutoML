@@ -1,0 +1,449 @@
+[2026-12-22T20:25:53.821+0500] {processor.py:186} INFO - Started process (PID=924) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:25:53.822+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:25:53.824+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:53.824+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:25:53.832+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:25:53.980+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:53.980+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_sensors
+[2026-12-22T20:25:54.030+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.029+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_sensors
+[2026-12-22T20:25:54.076+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.076+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:example_sensors
+[2026-12-22T20:25:54.168+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.167+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_sensors
+[2026-12-22T20:25:54.213+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.213+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_sensors
+[2026-12-22T20:25:54.256+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.256+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_sensors
+[2026-12-22T20:25:54.300+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.300+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_sensors
+[2026-12-22T20:25:54.301+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.301+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:25:54.316+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.316+0500] {dag.py:3262} INFO - Creating ORM DAG for example_sensors
+[2026-12-22T20:25:54.317+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:54.317+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:25:54.387+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.576 seconds
+[2026-12-22T20:27:20.489+0500] {processor.py:186} INFO - Started process (PID=993) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:27:20.490+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:27:20.492+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:20.492+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:27:20.503+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:27:20.530+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:20.529+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:27:20.542+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:20.542+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:27:20.591+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T20:28:52.596+0500] {processor.py:186} INFO - Started process (PID=1271) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:28:52.597+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:28:52.599+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:52.599+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:28:52.607+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:28:52.630+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:52.630+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:28:52.642+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:52.642+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:28:52.705+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.118 seconds
+[2026-12-22T20:30:06.918+0500] {processor.py:186} INFO - Started process (PID=1345) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:30:06.918+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:30:06.920+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:06.920+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:30:06.928+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:30:06.952+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:06.952+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:30:06.963+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:06.963+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:30:07.023+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.115 seconds
+[2026-12-22T20:31:15.181+0500] {processor.py:186} INFO - Started process (PID=1409) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:31:15.182+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:31:15.184+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:15.184+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:31:15.194+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:31:15.220+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:15.219+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:31:15.231+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:15.231+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:31:15.295+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.124 seconds
+[2026-12-22T20:32:28.691+0500] {processor.py:186} INFO - Started process (PID=1477) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:32:28.692+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:32:28.694+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:28.694+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:32:28.703+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:32:28.728+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:28.728+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:32:28.740+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:28.739+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:32:28.789+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2026-12-22T20:33:43.523+0500] {processor.py:186} INFO - Started process (PID=1549) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:33:43.524+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:33:43.526+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:43.526+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:33:43.533+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:33:43.556+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:43.555+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:33:43.566+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:43.566+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:33:43.616+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2026-12-22T20:35:02.794+0500] {processor.py:186} INFO - Started process (PID=1648) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:35:02.795+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:35:02.797+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:02.797+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:35:02.804+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:35:02.826+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:02.826+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:35:02.836+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:02.836+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:35:02.895+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.111 seconds
+[2026-12-22T20:36:13.180+0500] {processor.py:186} INFO - Started process (PID=1712) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:36:13.181+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:36:13.183+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:13.183+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:36:13.191+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:36:13.216+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:13.216+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:36:13.229+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:13.229+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:36:13.292+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.121 seconds
+[2026-12-22T20:37:23.808+0500] {processor.py:186} INFO - Started process (PID=1786) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:37:23.809+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:37:23.811+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:23.811+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:37:23.819+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:37:23.842+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:23.841+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:37:23.852+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:23.852+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:37:23.901+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2026-12-22T20:38:40.267+0500] {processor.py:186} INFO - Started process (PID=1858) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:38:40.268+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:38:40.270+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:40.270+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:38:40.279+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:38:40.303+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:40.303+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:38:40.314+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:40.314+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:38:40.363+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2026-12-22T20:39:54.686+0500] {processor.py:186} INFO - Started process (PID=1956) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:39:54.687+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:39:54.689+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:54.688+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:39:54.696+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:39:54.719+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:54.719+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:39:54.729+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:54.729+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:39:54.779+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-12-22T20:41:05.373+0500] {processor.py:186} INFO - Started process (PID=2028) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:41:05.374+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:41:05.376+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:05.376+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:41:05.384+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:41:05.406+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:05.406+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:41:05.416+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:05.416+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:41:05.477+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.114 seconds
+[2026-12-22T20:42:13.851+0500] {processor.py:186} INFO - Started process (PID=2226) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:42:13.852+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:42:13.854+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:13.853+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:42:13.861+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:42:13.882+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:13.882+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:42:13.892+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:13.892+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:42:13.944+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2026-12-22T20:43:26.379+0500] {processor.py:186} INFO - Started process (PID=2301) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:43:26.380+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:43:26.382+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:26.382+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:43:26.389+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:43:26.413+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:26.413+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:43:26.424+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:26.424+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:43:26.476+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2026-12-22T20:44:37.249+0500] {processor.py:186} INFO - Started process (PID=2374) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:44:37.250+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:44:37.252+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:37.251+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:44:37.259+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:44:37.280+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:37.280+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:44:37.290+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:37.290+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:44:37.337+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2026-12-22T20:45:49.803+0500] {processor.py:186} INFO - Started process (PID=2445) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:45:49.804+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:45:49.806+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:49.805+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:45:49.813+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:45:49.835+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:49.835+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:45:49.844+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:49.844+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:45:49.891+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2026-12-22T20:47:02.956+0500] {processor.py:186} INFO - Started process (PID=2516) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:47:02.957+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:47:02.960+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:02.959+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:47:02.969+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:47:02.994+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:02.993+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:47:03.005+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:03.005+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:47:03.056+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.111 seconds
+[2026-12-22T20:48:11.816+0500] {processor.py:186} INFO - Started process (PID=2607) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:48:11.817+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:48:11.819+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:11.819+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:48:11.826+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:48:11.848+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:11.848+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:48:11.857+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:11.857+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:48:11.907+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T20:49:24.752+0500] {processor.py:186} INFO - Started process (PID=2680) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:49:24.753+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:49:24.755+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:24.755+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:49:24.763+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:49:24.788+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:24.788+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:49:24.800+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:24.800+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:49:24.851+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-12-22T20:50:39.396+0500] {processor.py:186} INFO - Started process (PID=2754) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:50:39.396+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:50:39.398+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:39.398+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:50:39.406+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:50:39.429+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:39.429+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:50:39.439+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:50:39.439+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:50:39.498+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T20:51:52.664+0500] {processor.py:186} INFO - Started process (PID=2834) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:51:52.665+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:51:52.666+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:52.666+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:51:52.674+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:51:52.695+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:52.695+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:51:52.705+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:52.705+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:51:52.755+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2026-12-22T20:53:11.227+0500] {processor.py:186} INFO - Started process (PID=2899) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:53:11.227+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:53:11.229+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:11.229+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:53:11.237+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:53:11.259+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:11.259+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:53:11.269+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:11.269+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:53:11.329+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T20:54:28.738+0500] {processor.py:186} INFO - Started process (PID=2968) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:54:28.738+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:54:28.740+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:28.740+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:54:28.748+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:54:28.772+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:28.771+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:54:28.782+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:28.782+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:54:28.831+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-12-22T20:55:39.529+0500] {processor.py:186} INFO - Started process (PID=3031) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:55:39.530+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:55:39.532+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:39.531+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:55:39.539+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:55:39.561+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:39.561+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:55:39.572+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:39.572+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:55:39.631+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.111 seconds
+[2026-12-22T20:56:53.891+0500] {processor.py:186} INFO - Started process (PID=3095) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:56:53.892+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:56:53.894+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:53.894+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:56:53.903+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:56:53.927+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:53.927+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:56:53.938+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:53.938+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:56:53.989+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2026-12-22T20:58:07.038+0500] {processor.py:186} INFO - Started process (PID=3159) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:58:07.039+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:58:07.041+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:07.041+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:58:07.049+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:58:07.071+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:07.070+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:58:07.080+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:07.080+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:58:07.134+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds
+[2026-12-22T20:59:19.066+0500] {processor.py:186} INFO - Started process (PID=3223) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:59:19.067+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T20:59:19.069+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:19.069+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:59:19.076+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T20:59:19.099+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:19.099+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:59:19.110+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:19.109+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T20:59:19.169+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T21:00:35.605+0500] {processor.py:186} INFO - Started process (PID=3288) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:00:35.606+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:00:35.608+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:35.608+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:00:35.616+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:00:35.640+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:35.640+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:00:35.650+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:35.650+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:00:35.700+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2026-12-22T21:01:47.543+0500] {processor.py:186} INFO - Started process (PID=3351) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:01:47.544+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:01:47.546+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:47.546+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:01:47.555+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:01:47.579+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:47.579+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:01:47.590+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:47.590+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:01:47.650+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.116 seconds
+[2026-12-22T21:03:03.782+0500] {processor.py:186} INFO - Started process (PID=3417) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:03:03.783+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:03:03.785+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:03.784+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:03:03.793+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:03:03.815+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:03.815+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:03:03.826+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:03.826+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:03:03.871+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2026-12-22T21:04:19.028+0500] {processor.py:186} INFO - Started process (PID=3482) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:04:19.029+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:04:19.031+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:19.031+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:04:19.039+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:04:19.060+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:19.060+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:04:19.070+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:19.070+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:04:19.131+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T21:05:28.486+0500] {processor.py:186} INFO - Started process (PID=3552) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:05:28.487+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:05:28.489+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:28.489+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:05:28.497+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:05:28.519+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:28.519+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:05:28.529+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:28.529+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:05:28.576+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T21:06:37.382+0500] {processor.py:186} INFO - Started process (PID=3641) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:06:37.382+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:06:37.384+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:37.384+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:06:37.392+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:06:37.413+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:37.413+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:06:37.423+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:37.423+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:06:37.471+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2026-12-22T21:07:45.457+0500] {processor.py:186} INFO - Started process (PID=3703) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:07:45.458+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:07:45.460+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:45.460+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:07:45.469+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:07:45.493+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:45.493+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:07:45.504+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:45.504+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:07:45.570+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.123 seconds
+[2026-12-22T21:08:59.456+0500] {processor.py:186} INFO - Started process (PID=3767) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:08:59.457+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:08:59.459+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:59.459+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:08:59.466+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:08:59.487+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:59.487+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:08:59.497+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:59.497+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:08:59.543+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2026-12-22T21:10:11.946+0500] {processor.py:186} INFO - Started process (PID=3831) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:10:11.947+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:10:11.949+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:11.949+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:10:11.956+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:10:11.978+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:11.978+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:10:11.988+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:11.988+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:10:12.044+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2026-12-22T21:11:21.740+0500] {processor.py:186} INFO - Started process (PID=3895) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:11:21.741+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:11:21.743+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:21.743+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:11:21.750+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:11:21.772+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:21.772+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:11:21.782+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:21.782+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:11:21.830+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2026-12-22T21:12:30.257+0500] {processor.py:186} INFO - Started process (PID=3957) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:12:30.258+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:12:30.260+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:30.260+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:12:30.267+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:12:30.289+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:30.289+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:12:30.299+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:30.299+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:12:30.359+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2026-12-22T21:13:41.366+0500] {processor.py:186} INFO - Started process (PID=4020) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:13:41.367+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:13:41.369+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:41.369+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:13:41.376+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:13:41.398+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:41.398+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:13:41.408+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:41.408+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:13:41.466+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-12-22T21:15:00.471+0500] {processor.py:186} INFO - Started process (PID=4086) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:15:00.472+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:15:00.474+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:00.474+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:15:00.483+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:15:00.507+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:00.507+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:15:00.517+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:00.517+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:15:00.584+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.124 seconds
+[2026-12-22T21:16:12.428+0500] {processor.py:186} INFO - Started process (PID=4155) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:16:12.429+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:16:12.432+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:12.431+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:16:12.439+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:16:12.460+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:12.460+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:16:12.469+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:12.469+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:16:12.515+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2026-12-22T21:17:24.162+0500] {processor.py:186} INFO - Started process (PID=4228) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:17:24.163+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:17:24.165+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:24.165+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:17:24.173+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:17:24.195+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:24.194+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:17:24.204+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:24.204+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:17:24.253+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T21:18:43.302+0500] {processor.py:186} INFO - Started process (PID=4294) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:18:43.303+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:18:43.305+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:43.305+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:18:43.313+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:18:43.335+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:43.335+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:18:43.345+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:18:43.345+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:18:43.407+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.115 seconds
+[2026-12-22T21:19:57.849+0500] {processor.py:186} INFO - Started process (PID=4358) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:19:57.850+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:19:57.852+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:57.852+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:19:57.860+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:19:57.883+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:57.882+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:19:57.893+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:57.893+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:19:57.941+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2026-12-22T21:21:10.426+0500] {processor.py:186} INFO - Started process (PID=4424) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:21:10.427+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:21:10.429+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:10.429+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:21:10.437+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:21:10.458+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:10.458+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:21:10.468+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:10.468+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:21:10.515+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2026-12-22T21:22:22.457+0500] {processor.py:186} INFO - Started process (PID=4492) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:22:22.458+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:22:22.460+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:22.460+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:22:22.467+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:22:22.489+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:22.489+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:22:22.500+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:22.500+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:22:22.544+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2026-12-22T21:23:36.889+0500] {processor.py:186} INFO - Started process (PID=4557) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:23:36.890+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:23:36.892+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:36.892+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:23:36.900+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:23:36.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:36.924+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:23:36.935+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:36.935+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:23:36.985+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2026-12-22T21:24:49.883+0500] {processor.py:186} INFO - Started process (PID=4620) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:24:49.884+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:24:49.886+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:49.886+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:24:49.894+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:24:49.915+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:49.915+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:24:49.925+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:49.925+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:24:49.973+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2026-12-22T21:25:59.639+0500] {processor.py:186} INFO - Started process (PID=4742) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:25:59.640+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:25:59.642+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:59.642+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:25:59.649+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:25:59.671+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:59.671+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:25:59.680+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:59.680+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:25:59.739+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-12-22T21:27:13.254+0500] {processor.py:186} INFO - Started process (PID=4922) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:27:13.255+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:27:13.257+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:13.257+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:27:13.264+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:27:13.287+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:13.287+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:27:13.298+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:13.297+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:27:13.348+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-12-22T21:28:25.343+0500] {processor.py:186} INFO - Started process (PID=4985) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:28:25.344+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:28:25.346+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:25.346+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:28:25.354+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:28:25.375+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:25.375+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:28:25.385+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:25.385+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:28:25.434+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T21:29:36.501+0500] {processor.py:186} INFO - Started process (PID=5049) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:29:36.502+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:29:36.504+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:36.504+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:29:36.513+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:29:36.537+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:36.537+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:29:36.548+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:36.548+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:29:36.596+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2026-12-22T21:30:50.622+0500] {processor.py:186} INFO - Started process (PID=5114) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:30:50.623+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:30:50.625+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:50.625+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:30:50.633+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:30:50.654+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:50.654+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:30:50.664+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:50.664+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:30:50.713+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T21:32:06.289+0500] {processor.py:186} INFO - Started process (PID=5179) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:32:06.290+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:32:06.292+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:06.292+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:32:06.299+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:32:06.322+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:06.322+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:32:06.333+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:06.333+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:32:06.382+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-12-22T21:33:15.164+0500] {processor.py:186} INFO - Started process (PID=5242) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:33:15.164+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:33:15.166+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:15.166+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:33:15.174+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:33:15.196+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:15.196+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:33:15.207+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:15.207+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:33:15.271+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.116 seconds
+[2026-12-22T21:34:32.196+0500] {processor.py:186} INFO - Started process (PID=5306) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:34:32.197+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:34:32.199+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:32.198+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:34:32.206+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:34:32.228+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:32.228+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:34:32.238+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:32.238+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:34:32.288+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2026-12-22T21:35:45.607+0500] {processor.py:186} INFO - Started process (PID=5372) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:35:45.608+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:35:45.610+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:45.610+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:35:45.617+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:35:45.639+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:45.638+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:35:45.649+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:45.649+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:35:45.707+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2026-12-22T21:36:59.610+0500] {processor.py:186} INFO - Started process (PID=5460) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:36:59.611+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:36:59.613+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:59.613+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:36:59.622+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:36:59.645+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:59.645+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:36:59.655+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:59.655+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:36:59.715+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.116 seconds
+[2026-12-22T21:38:12.506+0500] {processor.py:186} INFO - Started process (PID=5527) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:38:12.507+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:38:12.509+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:12.509+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:38:12.517+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:38:12.547+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:12.547+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:38:12.562+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:12.562+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:38:12.626+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.129 seconds
+[2026-12-22T21:39:23.731+0500] {processor.py:186} INFO - Started process (PID=5591) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:39:23.732+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:39:23.734+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:23.734+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:39:23.741+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:39:23.762+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:23.762+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:39:23.772+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:23.772+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:39:23.826+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds
+[2026-12-22T21:40:35.235+0500] {processor.py:186} INFO - Started process (PID=5654) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:40:35.236+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:40:35.238+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:35.238+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:40:35.245+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:40:35.267+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:35.267+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:40:35.277+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:35.277+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:40:35.326+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2026-12-22T21:41:49.570+0500] {processor.py:186} INFO - Started process (PID=5718) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:41:49.571+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-22T21:41:49.573+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:49.573+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:41:49.582+0500] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-22T21:41:49.606+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:49.605+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:41:49.616+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:49.616+0500] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-22T21:41:49.665+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds

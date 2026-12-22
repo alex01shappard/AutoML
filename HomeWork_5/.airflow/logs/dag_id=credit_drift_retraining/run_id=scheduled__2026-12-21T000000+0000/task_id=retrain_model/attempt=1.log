@@ -1,0 +1,87 @@
+[2026-12-22T20:27:44.447+0500] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-22T20:27:44.465+0500] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: credit_drift_retraining.retrain_model scheduled__2026-12-21T00:00:00+00:00 [queued]>
+[2026-12-22T20:27:44.475+0500] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: credit_drift_retraining.retrain_model scheduled__2026-12-21T00:00:00+00:00 [queued]>
+[2026-12-22T20:27:44.476+0500] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2026-12-22T20:27:44.525+0500] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-12-21 00:00:00+00:00
+[2026-12-22T20:27:44.529+0500] {standard_task_runner.py:72} INFO - Started process 1059 to run task
+[2026-12-22T20:27:44.532+0500] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'credit_drift_retraining', 'retrain_model', 'scheduled__2026-12-21T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/credit_drift_retraining.py', '--cfg-path', '/tmp/tmpmkpxc_cb']
+[2026-12-22T20:27:44.534+0500] {standard_task_runner.py:105} INFO - Job 5: Subtask retrain_model
+[2026-12-22T20:27:44.618+0500] {task_command.py:467} INFO - Running <TaskInstance: credit_drift_retraining.retrain_model scheduled__2026-12-21T00:00:00+00:00 [running]> on host Vsevolod.localdomain
+[2026-12-22T20:27:44.872+0500] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='credit_drift_retraining' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-12-21T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-12-21T00:00:00+00:00'
+[2026-12-22T20:27:44.873+0500] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-12-22T20:27:44.874+0500] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-12-22T20:27:44.875+0500] {logging_mixin.py:190} INFO - Current task name:retrain_model state:running start_date:2026-12-22 15:27:44.466066+00:00
+[2026-12-22T20:27:44.876+0500] {logging_mixin.py:190} INFO - Dag name:credit_drift_retraining and current dag run status:running
+[2026-12-22T20:27:44.877+0500] {taskinstance.py:731} INFO - ::endgroup::
+[2026-12-22T20:27:45.821+0500] {logging_mixin.py:190} INFO - Drift detected. Starting retraining.
+[2026-12-22T20:27:45.824+0500] {logging_mixin.py:190} INFO - ============================================================
+[2026-12-22T20:27:45.824+0500] {logging_mixin.py:190} INFO - TRAINING MODEL: catboost_retrained
+[2026-12-22T20:27:45.825+0500] {logging_mixin.py:190} INFO - ============================================================
+[2026-12-22T20:27:45.855+0500] {logging_mixin.py:190} INFO - 
+Original dataset sizes:
+[2026-12-22T20:27:45.856+0500] {logging_mixin.py:190} INFO - Train: (600, 21)
+[2026-12-22T20:27:45.857+0500] {logging_mixin.py:190} INFO - Reference: (200, 21)
+[2026-12-22T20:27:45.858+0500] {logging_mixin.py:190} INFO - Test: (200, 21)
+[2026-12-22T20:27:45.865+0500] {logging_mixin.py:190} INFO - 
+Current added to training data.
+[2026-12-22T20:27:45.866+0500] {logging_mixin.py:190} INFO - Original Train portion: (480, 21)
+[2026-12-22T20:27:45.867+0500] {logging_mixin.py:190} INFO - Current: (200, 21)
+[2026-12-22T20:27:45.867+0500] {logging_mixin.py:190} INFO - Combined Train: (680, 21)
+[2026-12-22T20:27:45.868+0500] {logging_mixin.py:190} INFO - Validation: (120, 21)
+[2026-12-22T20:27:45.880+0500] {logging_mixin.py:190} INFO - 
+Dataset sizes after preparation:
+[2026-12-22T20:27:45.880+0500] {logging_mixin.py:190} INFO - Train: (680, 20)
+[2026-12-22T20:27:45.881+0500] {logging_mixin.py:190} INFO - Validation: (120, 20)
+[2026-12-22T20:27:45.882+0500] {logging_mixin.py:190} INFO - Test: (200, 20)
+[2026-12-22T20:27:45.883+0500] {logging_mixin.py:190} INFO - 
+Categorical features:
+[2026-12-22T20:27:45.883+0500] {logging_mixin.py:190} INFO - ['checking_status', 'credit_history', 'purpose', 'savings_status', 'employment', 'personal_status', 'other_parties', 'property_magnitude', 'other_payment_plans', 'housing', 'job', 'own_telephone', 'foreign_worker']
+[2026-12-22T20:27:45.884+0500] {logging_mixin.py:190} INFO - 
+Starting CatBoost training...
+[2026-12-22T20:27:45.945+0500] {logging_mixin.py:190} INFO - 0:	learn: 0.4486486	test: 0.4615385	best: 0.4615385 (0)	total: 50ms	remaining: 30s
+[2026-12-22T20:27:46.223+0500] {logging_mixin.py:190} INFO - 100:	learn: 0.8217054	test: 0.5263158	best: 0.5614035 (98)	total: 325ms	remaining: 1.61s
+[2026-12-22T20:27:46.453+0500] {logging_mixin.py:190} INFO - 200:	learn: 0.9267139	test: 0.6000000	best: 0.6101695 (191)	total: 553ms	remaining: 1.1s
+[2026-12-22T20:27:46.589+0500] {logging_mixin.py:190} INFO - Stopped by overfitting detector  (60 iterations wait)
+[2026-12-22T20:27:46.590+0500] {logging_mixin.py:190} INFO - bestTest = 0.6229508197
+[2026-12-22T20:27:46.591+0500] {logging_mixin.py:190} INFO - bestIteration = 207
+[2026-12-22T20:27:46.591+0500] {logging_mixin.py:190} INFO - Shrink model to first 208 iterations.
+[2026-12-22T20:27:46.600+0500] {logging_mixin.py:190} INFO - 
+Training completed.
+[2026-12-22T20:27:46.612+0500] {logging_mixin.py:190} INFO - 
+========== TEST METRICS ==========
+[2026-12-22T20:27:46.613+0500] {logging_mixin.py:190} INFO - Accuracy:  0.7750
+[2026-12-22T20:27:46.614+0500] {logging_mixin.py:190} INFO - Precision: 0.6596
+[2026-12-22T20:27:46.615+0500] {logging_mixin.py:190} INFO - Recall:    0.5167
+[2026-12-22T20:27:46.616+0500] {logging_mixin.py:190} INFO - F1-score:  0.5794
+[2026-12-22T20:27:46.617+0500] {logging_mixin.py:190} INFO - ROC-AUC:   0.7977
+[2026-12-22T20:27:46.618+0500] {logging_mixin.py:190} INFO - 
+Confusion Matrix:
+[2026-12-22T20:27:46.618+0500] {logging_mixin.py:190} INFO - [[124, 16], [29, 31]]
+[2026-12-22T20:27:46.619+0500] {logging_mixin.py:190} INFO - 
+Classification Report:
+[2026-12-22T20:27:46.620+0500] {logging_mixin.py:190} INFO -               precision    recall  f1-score   support
+
+        good       0.81      0.89      0.85       140
+         bad       0.66      0.52      0.58        60
+
+    accuracy                           0.78       200
+   macro avg       0.74      0.70      0.71       200
+weighted avg       0.77      0.78      0.77       200
+[2026-12-22T20:27:46.667+0500] {logging_mixin.py:190} INFO - 
+========== SAVED ARTIFACTS ==========
+[2026-12-22T20:27:46.668+0500] {logging_mixin.py:190} INFO - Model: /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/models/catboost_retrained.cbm
+[2026-12-22T20:27:46.669+0500] {logging_mixin.py:190} INFO - Metadata: /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/models/catboost_retrained_metadata.json
+[2026-12-22T20:27:46.670+0500] {logging_mixin.py:190} INFO - Metrics: /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/reports/retrained_metrics.json
+[2026-12-22T20:27:46.670+0500] {logging_mixin.py:190} INFO - Predictions: /mnt/c/Users/wilfr/OneDrive/Desktop/Projects/AutoML/HomeWork_5/reports/retrained_test_predictions.csv
+[2026-12-22T20:27:46.671+0500] {logging_mixin.py:190} INFO - 
+catboost_retrained successfully trained!
+[2026-12-22T20:27:46.672+0500] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-22T20:27:46.683+0500] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-12-22T20:27:46.684+0500] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=credit_drift_retraining, task_id=retrain_model, run_id=scheduled__2026-12-21T00:00:00+00:00, execution_date=20261221T000000, start_date=20261222T152744, end_date=20261222T152746
+[2026-12-22T20:27:46.735+0500] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-12-22T20:27:46.736+0500] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-12-22T20:27:46.737+0500] {logging_mixin.py:190} INFO - Dag name:credit_drift_retraining queued_at:2026-12-22 15:27:35.192357+00:00
+[2026-12-22T20:27:46.737+0500] {logging_mixin.py:190} INFO - Task hostname:Vsevolod.localdomain operator:PythonOperator
+[2026-12-22T20:27:46.757+0500] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-22T20:27:46.774+0500] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-22T20:27:46.776+0500] {local_task_job_runner.py:245} INFO - ::endgroup::

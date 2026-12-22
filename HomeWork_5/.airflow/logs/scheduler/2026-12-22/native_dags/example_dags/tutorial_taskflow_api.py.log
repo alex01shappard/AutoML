@@ -1,0 +1,456 @@
+[2026-12-22T20:25:32.242+0500] {processor.py:186} INFO - Started process (PID=909) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:25:32.243+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:25:32.245+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.245+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:25:32.251+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:25:32.391+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.391+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:tutorial_taskflow_api
+[2026-12-22T20:25:32.437+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.437+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:tutorial_taskflow_api
+[2026-12-22T20:25:32.495+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.495+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:tutorial_taskflow_api
+[2026-12-22T20:25:32.574+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.573+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:tutorial_taskflow_api
+[2026-12-22T20:25:32.617+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.617+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:tutorial_taskflow_api
+[2026-12-22T20:25:32.659+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.658+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:tutorial_taskflow_api
+[2026-12-22T20:25:32.701+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.701+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:tutorial_taskflow_api
+[2026-12-22T20:25:32.701+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.701+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:25:32.715+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.715+0500] {dag.py:3262} INFO - Creating ORM DAG for tutorial_taskflow_api
+[2026-12-22T20:25:32.716+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:32.716+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:25:32.779+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.546 seconds
+[2026-12-22T20:27:03.264+0500] {processor.py:186} INFO - Started process (PID=978) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:27:03.265+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:27:03.267+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:03.267+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:27:03.273+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:27:03.292+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:03.292+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:27:03.304+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:03.304+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:27:03.355+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.100 seconds
+[2026-12-22T20:28:01.545+0500] {processor.py:186} INFO - Started process (PID=1122) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:28:01.546+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:28:01.548+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:01.548+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:28:01.554+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:28:01.573+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:01.573+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:28:01.584+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:28:01.584+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:28:01.641+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.105 seconds
+[2026-12-22T20:29:23.215+0500] {processor.py:186} INFO - Started process (PID=1306) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:29:23.216+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:29:23.218+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:23.218+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:29:23.224+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:29:23.242+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:23.242+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:29:23.251+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:23.251+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:29:23.299+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.093 seconds
+[2026-12-22T20:30:35.381+0500] {processor.py:186} INFO - Started process (PID=1371) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:30:35.382+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:30:35.384+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:35.384+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:30:35.390+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:30:35.408+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:35.408+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:30:35.418+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:35.418+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:30:35.467+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.097 seconds
+[2026-12-22T20:31:46.616+0500] {processor.py:186} INFO - Started process (PID=1436) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:31:46.617+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:31:46.619+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:46.619+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:31:46.625+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:31:46.642+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:46.642+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:31:46.653+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:46.652+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:31:46.709+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2026-12-22T20:33:02.504+0500] {processor.py:186} INFO - Started process (PID=1512) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:33:02.504+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:33:02.506+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:02.506+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:33:02.512+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:33:02.531+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:02.531+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:33:02.542+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:33:02.542+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:33:02.592+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.098 seconds
+[2026-12-22T20:34:18.130+0500] {processor.py:186} INFO - Started process (PID=1577) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:34:18.131+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:34:18.133+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:18.133+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:34:18.139+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:34:18.157+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:18.157+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:34:18.167+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:18.167+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:34:18.260+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.139 seconds
+[2026-12-22T20:35:30.786+0500] {processor.py:186} INFO - Started process (PID=1674) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:35:30.787+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:35:30.789+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:30.789+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:35:30.795+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:35:30.813+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:30.812+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:35:30.823+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:30.823+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:35:30.871+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2026-12-22T20:36:41.222+0500] {processor.py:186} INFO - Started process (PID=1741) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:36:41.223+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:36:41.225+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:41.225+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:36:41.231+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:36:41.249+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:41.249+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:36:41.259+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:41.259+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:36:41.321+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.108 seconds
+[2026-12-22T20:37:51.744+0500] {processor.py:186} INFO - Started process (PID=1816) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:37:51.745+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:37:51.747+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:51.747+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:37:51.753+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:37:51.772+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:51.772+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:37:51.783+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:51.783+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:37:51.830+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2026-12-22T20:39:11.535+0500] {processor.py:186} INFO - Started process (PID=1909) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:39:11.536+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:39:11.538+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:11.538+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:39:11.544+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:39:11.563+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:11.563+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:39:11.574+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:11.574+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:39:11.622+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.096 seconds
+[2026-12-22T20:40:24.860+0500] {processor.py:186} INFO - Started process (PID=1987) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:40:24.861+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:40:24.864+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:24.863+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:40:24.871+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:40:24.891+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:24.891+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:40:24.903+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:24.903+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:40:25.005+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.155 seconds
+[2026-12-22T20:41:33.120+0500] {processor.py:186} INFO - Started process (PID=2183) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:41:33.121+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:41:33.123+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:33.123+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:41:33.129+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:41:33.147+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:33.147+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:41:33.157+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:33.157+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:41:33.213+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2026-12-22T20:42:43.404+0500] {processor.py:186} INFO - Started process (PID=2257) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:42:43.405+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:42:43.407+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:43.406+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:42:43.413+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:42:43.433+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:43.432+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:42:43.444+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:43.444+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:42:43.494+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.100 seconds
+[2026-12-22T20:43:53.852+0500] {processor.py:186} INFO - Started process (PID=2330) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:43:53.853+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:43:53.855+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:53.855+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:43:53.861+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:43:53.878+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:53.878+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:43:53.890+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:53.890+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:43:53.973+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.130 seconds
+[2026-12-22T20:45:06.238+0500] {processor.py:186} INFO - Started process (PID=2402) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:45:06.239+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:45:06.241+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:06.241+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:45:06.247+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:45:06.264+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:06.264+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:45:06.275+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:06.274+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:45:06.321+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.092 seconds
+[2026-12-22T20:46:18.363+0500] {processor.py:186} INFO - Started process (PID=2476) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:46:18.364+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:46:18.366+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:18.366+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:46:18.372+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:46:18.393+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:18.393+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:46:18.405+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:18.405+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:46:18.453+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.099 seconds
+[2026-12-22T20:47:29.564+0500] {processor.py:186} INFO - Started process (PID=2556) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:47:29.565+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:47:29.567+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:29.567+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:47:29.573+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:47:29.592+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:29.592+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:47:29.603+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:29.603+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:47:29.650+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2026-12-22T20:48:41.478+0500] {processor.py:186} INFO - Started process (PID=2633) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:48:41.479+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:48:41.481+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:41.480+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:48:41.488+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:48:41.506+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:41.506+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:48:41.517+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:41.517+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:48:41.576+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.108 seconds
+[2026-12-22T20:49:57.208+0500] {processor.py:186} INFO - Started process (PID=2707) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:49:57.209+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:49:57.210+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:57.210+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:49:57.217+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:49:57.235+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:57.235+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:49:57.245+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:57.245+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:49:57.293+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2026-12-22T20:51:08.078+0500] {processor.py:186} INFO - Started process (PID=2786) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:51:08.079+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:51:08.081+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:08.081+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:51:08.087+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:51:08.105+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:08.105+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:51:08.116+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:08.116+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:51:08.182+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.114 seconds
+[2026-12-22T20:52:22.830+0500] {processor.py:186} INFO - Started process (PID=2860) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:52:22.831+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:52:22.833+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:22.833+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:52:22.841+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:52:22.861+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:22.861+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:52:22.873+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:22.873+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:52:22.932+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.114 seconds
+[2026-12-22T20:53:43.842+0500] {processor.py:186} INFO - Started process (PID=2929) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:53:43.843+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:53:43.845+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:43.845+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:53:43.851+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:53:43.868+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:43.868+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:53:43.878+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:43.878+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:53:43.938+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.105 seconds
+[2026-12-22T20:54:57.414+0500] {processor.py:186} INFO - Started process (PID=2993) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:54:57.415+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:54:57.417+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:57.416+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:54:57.422+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:54:57.441+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:57.440+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:54:57.451+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:57.451+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:54:57.508+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.104 seconds
+[2026-12-22T20:56:10.516+0500] {processor.py:186} INFO - Started process (PID=3056) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:56:10.517+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:56:10.519+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:10.518+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:56:10.526+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:56:10.545+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:10.545+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:56:10.556+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:10.556+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:56:10.616+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.111 seconds
+[2026-12-22T20:57:22.301+0500] {processor.py:186} INFO - Started process (PID=3120) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:57:22.302+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:57:22.303+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:22.303+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:57:22.309+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:57:22.328+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:22.327+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:57:22.338+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:22.338+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:57:22.387+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.096 seconds
+[2026-12-22T20:58:34.714+0500] {processor.py:186} INFO - Started process (PID=3184) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:58:34.715+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:58:34.717+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:34.717+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:58:34.723+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:58:34.742+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:34.742+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:58:34.755+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:34.754+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:58:34.807+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.103 seconds
+[2026-12-22T20:59:47.873+0500] {processor.py:186} INFO - Started process (PID=3248) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:59:47.874+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T20:59:47.876+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:47.876+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:59:47.882+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T20:59:47.902+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:47.902+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T20:59:47.913+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:47.913+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T20:59:47.965+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2026-12-22T21:01:05.070+0500] {processor.py:186} INFO - Started process (PID=3314) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:01:05.071+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:01:05.073+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:05.073+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:01:05.079+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:01:05.096+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:05.096+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:01:05.106+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:05.106+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:01:05.154+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2026-12-22T21:02:19.434+0500] {processor.py:186} INFO - Started process (PID=3379) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:02:19.435+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:02:19.437+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:19.437+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:02:19.443+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:02:19.463+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:19.463+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:02:19.474+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:19.474+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:02:19.522+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.097 seconds
+[2026-12-22T21:03:30.814+0500] {processor.py:186} INFO - Started process (PID=3442) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:03:30.815+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:03:30.817+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:30.816+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:03:30.823+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:03:30.841+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:30.841+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:03:30.851+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:30.851+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:03:30.923+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.119 seconds
+[2026-12-22T21:04:47.763+0500] {processor.py:186} INFO - Started process (PID=3508) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:04:47.764+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:04:47.766+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:47.765+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:04:47.771+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:04:47.790+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:47.790+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:04:47.800+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:47.800+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:04:47.844+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.091 seconds
+[2026-12-22T21:05:54.990+0500] {processor.py:186} INFO - Started process (PID=3601) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:05:54.991+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:05:54.992+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:54.992+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:05:54.998+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:05:55.016+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:55.016+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:05:55.028+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:55.028+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:05:55.077+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.097 seconds
+[2026-12-22T21:07:05.464+0500] {processor.py:186} INFO - Started process (PID=3666) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:07:05.465+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:07:05.467+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:05.467+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:07:05.473+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:07:05.490+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:05.490+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:07:05.500+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:05.500+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:07:05.548+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.093 seconds
+[2026-12-22T21:08:13.659+0500] {processor.py:186} INFO - Started process (PID=3728) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:08:13.660+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:08:13.662+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:13.661+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:08:13.668+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:08:13.687+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:13.687+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:08:13.698+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:13.698+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:08:13.762+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.113 seconds
+[2026-12-22T21:09:27.744+0500] {processor.py:186} INFO - Started process (PID=3793) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:09:27.745+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:09:27.747+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:27.746+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:09:27.752+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:09:27.770+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:27.770+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:09:27.780+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:27.780+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:09:27.832+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.098 seconds
+[2026-12-22T21:10:38.955+0500] {processor.py:186} INFO - Started process (PID=3855) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:10:38.956+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:10:38.958+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:38.958+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:10:38.964+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:10:38.982+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:38.982+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:10:38.991+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:38.991+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:10:39.048+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.102 seconds
+[2026-12-22T21:11:47.367+0500] {processor.py:186} INFO - Started process (PID=3918) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:11:47.368+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:11:47.370+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:47.370+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:11:47.376+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:11:47.394+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:47.394+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:11:47.404+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:47.404+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:11:47.453+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2026-12-22T21:12:59.505+0500] {processor.py:186} INFO - Started process (PID=3982) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:12:59.506+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:12:59.508+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:59.508+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:12:59.514+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:12:59.531+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:59.531+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:12:59.543+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:59.543+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:12:59.586+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.090 seconds
+[2026-12-22T21:14:15.896+0500] {processor.py:186} INFO - Started process (PID=4047) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:14:15.897+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:14:15.899+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:15.899+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:14:15.906+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:14:15.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:15.924+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:14:15.935+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:15.934+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:14:15.985+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.098 seconds
+[2026-12-22T21:15:28.117+0500] {processor.py:186} INFO - Started process (PID=4112) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:15:28.118+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:15:28.120+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:28.119+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:15:28.126+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:15:28.143+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:28.143+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:15:28.153+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:28.153+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:15:28.202+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2026-12-22T21:16:40.592+0500] {processor.py:186} INFO - Started process (PID=4180) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:16:40.593+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:16:40.595+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:40.595+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:16:40.601+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:16:40.618+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:40.618+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:16:40.630+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:40.629+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:16:40.677+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2026-12-22T21:17:58.669+0500] {processor.py:186} INFO - Started process (PID=4255) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:17:58.670+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:17:58.672+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:58.671+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:17:58.677+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:17:58.695+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:58.695+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:17:58.706+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:58.705+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:17:58.768+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.109 seconds
+[2026-12-22T21:19:13.213+0500] {processor.py:186} INFO - Started process (PID=4320) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:19:13.213+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:19:13.216+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:13.215+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:19:13.221+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:19:13.241+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:13.240+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:19:13.252+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:13.252+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:19:13.301+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.099 seconds
+[2026-12-22T21:20:26.998+0500] {processor.py:186} INFO - Started process (PID=4384) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:20:26.999+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:20:27.001+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:27.001+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:20:27.009+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:20:27.029+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:27.029+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:20:27.041+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:27.041+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:20:27.093+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.106 seconds
+[2026-12-22T21:21:39.059+0500] {processor.py:186} INFO - Started process (PID=4448) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:21:39.059+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:21:39.061+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:39.061+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:21:39.067+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:21:39.085+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:39.085+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:21:39.095+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:39.094+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:21:39.143+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.094 seconds
+[2026-12-22T21:22:54.346+0500] {processor.py:186} INFO - Started process (PID=4519) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:22:54.347+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:22:54.349+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:54.349+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:22:54.355+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:22:54.372+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:54.372+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:22:54.383+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:54.383+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:22:54.432+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.096 seconds
+[2026-12-22T21:24:04.392+0500] {processor.py:186} INFO - Started process (PID=4581) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:24:04.393+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:24:04.395+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:04.395+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:24:04.402+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:24:04.421+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:04.420+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:24:04.432+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:24:04.432+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:24:04.492+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.110 seconds
+[2026-12-22T21:25:18.058+0500] {processor.py:186} INFO - Started process (PID=4646) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:25:18.059+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:25:18.061+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:18.061+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:25:18.067+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:25:18.084+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:18.084+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:25:18.109+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:18.109+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:25:18.168+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.119 seconds
+[2026-12-22T21:26:30.394+0500] {processor.py:186} INFO - Started process (PID=4771) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:26:30.395+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:26:30.397+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:30.397+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:26:30.404+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:26:30.424+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:30.424+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:26:30.435+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:30.435+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:26:30.494+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.111 seconds
+[2026-12-22T21:27:36.397+0500] {processor.py:186} INFO - Started process (PID=4945) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:27:36.398+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:27:36.400+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:36.400+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:27:36.406+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:27:36.426+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:36.426+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:27:36.438+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:36.437+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:27:36.509+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.122 seconds
+[2026-12-22T21:28:52.082+0500] {processor.py:186} INFO - Started process (PID=5010) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:28:52.083+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:28:52.085+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:52.085+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:28:52.091+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:28:52.112+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:52.112+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:28:52.123+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:52.123+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:28:52.170+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.098 seconds
+[2026-12-22T21:30:05.180+0500] {processor.py:186} INFO - Started process (PID=5074) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:30:05.181+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:30:05.183+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:05.183+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:30:05.189+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:30:05.207+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:05.207+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:30:05.217+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:05.217+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:30:05.280+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.109 seconds
+[2026-12-22T21:31:18.499+0500] {processor.py:186} INFO - Started process (PID=5139) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:31:18.500+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:31:18.502+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:18.501+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:31:18.508+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:31:18.525+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:18.525+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:31:18.536+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:18.536+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:31:18.584+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.095 seconds
+[2026-12-22T21:32:32.413+0500] {processor.py:186} INFO - Started process (PID=5204) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:32:32.414+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:32:32.416+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:32.415+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:32:32.421+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:32:32.439+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:32.439+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:32:32.448+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:32.448+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:32:32.495+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.092 seconds
+[2026-12-22T21:33:43.010+0500] {processor.py:186} INFO - Started process (PID=5266) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:33:43.011+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:33:43.013+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:43.013+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:33:43.019+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:33:43.037+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:43.037+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:33:43.047+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:43.047+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:33:43.111+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.110 seconds
+[2026-12-22T21:35:02.428+0500] {processor.py:186} INFO - Started process (PID=5333) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:35:02.429+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:35:02.431+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:02.431+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:35:02.439+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:35:02.461+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:02.461+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:35:02.472+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:35:02.472+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:35:02.523+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.106 seconds
+[2026-12-22T21:36:11.753+0500] {processor.py:186} INFO - Started process (PID=5396) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:36:11.754+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:36:11.756+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:11.755+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:36:11.762+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:36:11.780+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:11.780+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:36:11.791+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:11.791+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:36:11.839+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.096 seconds
+[2026-12-22T21:37:29.951+0500] {processor.py:186} INFO - Started process (PID=5489) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:37:29.952+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:37:29.954+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:29.954+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:37:29.959+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:37:29.977+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:29.977+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:37:29.988+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:29.988+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:37:30.034+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.092 seconds
+[2026-12-22T21:38:39.836+0500] {processor.py:186} INFO - Started process (PID=5551) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:38:39.837+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:38:39.839+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:39.838+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:38:39.845+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:38:39.862+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:39.862+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:38:39.872+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:39.872+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:38:39.935+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.108 seconds
+[2026-12-22T21:39:50.546+0500] {processor.py:186} INFO - Started process (PID=5614) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:39:50.547+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:39:50.549+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:50.549+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:39:50.555+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:39:50.574+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:50.574+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:39:50.584+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:50.584+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:39:50.646+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.110 seconds
+[2026-12-22T21:41:06.157+0500] {processor.py:186} INFO - Started process (PID=5679) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:41:06.158+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:41:06.160+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:06.160+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:41:06.166+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:41:06.188+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:06.188+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:41:06.201+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:06.200+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:41:06.271+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.126 seconds
+[2026-12-22T21:42:19.903+0500] {processor.py:186} INFO - Started process (PID=5745) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:42:19.904+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-12-22T21:42:19.906+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:19.905+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:42:19.911+0500] {processor.py:925} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-12-22T21:42:19.930+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:19.930+0500] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-22T21:42:19.940+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:19.940+0500] {dag.py:4180} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-12-22T21:42:19.986+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.093 seconds

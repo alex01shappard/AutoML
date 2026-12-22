@@ -1,0 +1,576 @@
+[2026-12-22T20:25:19.324+0500] {processor.py:186} INFO - Started process (PID=901) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:25:19.325+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:25:19.327+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.327+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:25:19.334+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:25:19.470+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.470+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_xcom_args
+[2026-12-22T20:25:19.515+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.515+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_xcom_args
+[2026-12-22T20:25:19.566+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.566+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:example_xcom_args
+[2026-12-22T20:25:19.649+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.649+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_xcom_args
+[2026-12-22T20:25:19.692+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.692+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_xcom_args
+[2026-12-22T20:25:19.737+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.737+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_xcom_args
+[2026-12-22T20:25:19.782+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.781+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_xcom_args
+[2026-12-22T20:25:19.874+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.874+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG:example_xcom_args_with_operators
+[2026-12-22T20:25:19.919+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.919+0500] {override.py:1930} INFO - Created Permission View: can edit on DAG:example_xcom_args_with_operators
+[2026-12-22T20:25:19.962+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:19.962+0500] {override.py:1930} INFO - Created Permission View: can read on DAG:example_xcom_args_with_operators
+[2026-12-22T20:25:20.041+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.041+0500] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:example_xcom_args_with_operators
+[2026-12-22T20:25:20.094+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.094+0500] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:example_xcom_args_with_operators
+[2026-12-22T20:25:20.140+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.139+0500] {override.py:1930} INFO - Created Permission View: can read on DAG Run:example_xcom_args_with_operators
+[2026-12-22T20:25:20.185+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.185+0500] {override.py:1930} INFO - Created Permission View: can create on DAG Run:example_xcom_args_with_operators
+[2026-12-22T20:25:20.186+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.186+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:25:20.200+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.200+0500] {dag.py:3262} INFO - Creating ORM DAG for example_xcom_args
+[2026-12-22T20:25:20.201+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.201+0500] {dag.py:3262} INFO - Creating ORM DAG for example_xcom_args_with_operators
+[2026-12-22T20:25:20.202+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.202+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:25:20.203+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:20.203+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:25:20.271+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.958 seconds
+[2026-12-22T20:26:52.873+0500] {processor.py:186} INFO - Started process (PID=970) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:26:52.874+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:26:52.876+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:52.876+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:26:52.884+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:26:52.906+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:52.905+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:26:52.916+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:52.915+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:26:52.919+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:52.919+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:26:52.974+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.111 seconds
+[2026-12-22T20:27:52.306+0500] {processor.py:186} INFO - Started process (PID=1114) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:27:52.307+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:27:52.309+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:52.308+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:27:52.316+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:27:52.340+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:52.340+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:27:52.351+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:52.351+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:27:52.354+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:52.354+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:27:52.410+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.114 seconds
+[2026-12-22T20:29:13.046+0500] {processor.py:186} INFO - Started process (PID=1298) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:13.047+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:29:13.049+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:13.049+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:13.059+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:13.085+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:13.085+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:29:13.097+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:13.097+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:29:13.102+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:13.102+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:29:13.161+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.126 seconds
+[2026-12-22T20:29:51.886+0500] {processor.py:186} INFO - Started process (PID=1330) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:51.887+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:29:51.889+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:51.889+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:51.896+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:29:51.919+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:51.919+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:29:51.929+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:51.929+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:29:51.932+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:51.932+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:29:51.978+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T20:31:00.490+0500] {processor.py:186} INFO - Started process (PID=1392) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:31:00.491+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:31:00.493+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:00.493+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:31:00.501+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:31:00.522+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:00.522+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:31:00.533+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:00.533+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:31:00.536+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:00.536+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:31:00.595+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.115 seconds
+[2026-12-22T20:32:12.301+0500] {processor.py:186} INFO - Started process (PID=1458) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:12.302+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:32:12.304+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:12.303+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:12.311+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:12.334+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:12.333+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:32:12.344+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:12.344+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:32:12.348+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:12.348+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:32:12.394+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T20:32:52.380+0500] {processor.py:186} INFO - Started process (PID=1504) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:52.381+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:32:52.383+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:52.383+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:52.390+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:32:52.412+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:52.412+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:32:52.422+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:52.422+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:32:52.426+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:52.426+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:32:52.488+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.117 seconds
+[2026-12-22T20:34:08.909+0500] {processor.py:186} INFO - Started process (PID=1569) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:34:08.910+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:34:08.912+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:08.912+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:34:08.919+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:34:08.941+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:08.941+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:34:08.953+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:08.953+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:34:08.956+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:08.956+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:34:09.013+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.113 seconds
+[2026-12-22T20:35:21.282+0500] {processor.py:186} INFO - Started process (PID=1666) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:35:21.283+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:35:21.284+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:21.284+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:35:21.291+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:35:21.313+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:21.313+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:35:21.323+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:21.323+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:35:21.326+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:21.326+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:35:21.373+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T20:36:32.453+0500] {processor.py:186} INFO - Started process (PID=1733) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:36:32.454+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:36:32.456+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:32.456+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:36:32.463+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:36:32.485+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:32.485+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:36:32.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:32.496+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:36:32.499+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:32.499+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:36:32.544+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T20:37:41.453+0500] {processor.py:186} INFO - Started process (PID=1806) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:37:41.454+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:37:41.456+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:41.456+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:37:41.463+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:37:41.485+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:41.485+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:37:41.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:41.496+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:37:41.499+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:41.499+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:37:41.546+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T20:38:23.576+0500] {processor.py:186} INFO - Started process (PID=1844) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:38:23.577+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:38:23.579+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:23.579+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:38:23.586+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:38:23.608+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:23.608+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:38:23.618+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:23.618+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:38:23.621+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:38:23.621+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:38:23.667+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.101 seconds
+[2026-12-22T20:39:04.705+0500] {processor.py:186} INFO - Started process (PID=1902) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:39:04.706+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:39:04.708+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:04.708+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:39:04.715+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:39:04.737+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:04.737+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:39:04.748+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:04.748+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:39:04.752+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:04.751+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:39:04.809+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.114 seconds
+[2026-12-22T20:40:16.578+0500] {processor.py:186} INFO - Started process (PID=1980) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:40:16.579+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:40:16.581+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:16.581+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:40:16.588+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:40:16.609+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:16.609+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:40:16.619+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:16.619+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:40:16.622+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:16.622+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:40:16.668+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.099 seconds
+[2026-12-22T20:41:26.435+0500] {processor.py:186} INFO - Started process (PID=2176) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:41:26.436+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:41:26.438+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:26.437+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:41:26.444+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:41:26.465+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:26.465+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:41:26.476+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:26.476+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:41:26.479+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:26.479+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:41:26.525+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T20:42:35.960+0500] {processor.py:186} INFO - Started process (PID=2250) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:42:35.961+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:42:35.963+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:35.963+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:42:35.970+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:42:35.992+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:35.991+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:42:36.002+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:36.002+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:42:36.005+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:36.005+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:42:36.053+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T20:43:45.900+0500] {processor.py:186} INFO - Started process (PID=2321) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:43:45.900+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:43:45.902+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:45.902+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:43:45.910+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:43:45.931+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:45.931+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:43:45.941+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:45.941+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:43:45.944+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:45.944+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:43:45.990+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T20:44:58.446+0500] {processor.py:186} INFO - Started process (PID=2395) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:44:58.447+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:44:58.449+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:58.449+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:44:58.456+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:44:58.478+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:58.478+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:44:58.488+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:58.488+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:44:58.491+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:44:58.491+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:44:58.537+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T20:46:11.018+0500] {processor.py:186} INFO - Started process (PID=2469) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:46:11.019+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:46:11.021+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:11.021+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:46:11.028+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:46:11.050+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:11.050+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:46:11.062+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:11.062+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:46:11.066+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:11.066+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:46:11.119+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.111 seconds
+[2026-12-22T20:47:22.114+0500] {processor.py:186} INFO - Started process (PID=2545) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:47:22.115+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:47:22.117+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:22.117+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:47:22.124+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:47:22.146+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:22.146+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:47:22.156+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:22.156+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:47:22.160+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:22.160+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:47:22.207+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T20:48:32.947+0500] {processor.py:186} INFO - Started process (PID=2626) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:48:32.948+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:48:32.950+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:32.950+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:48:32.957+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:48:32.979+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:32.979+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:48:32.989+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:32.989+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:48:32.993+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:32.993+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:48:33.042+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.104 seconds
+[2026-12-22T20:49:49.240+0500] {processor.py:186} INFO - Started process (PID=2700) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:49:49.241+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:49:49.243+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:49.243+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:49:49.250+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:49:49.272+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:49.272+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:49:49.282+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:49.282+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:49:49.285+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:49.285+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:49:49.331+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.101 seconds
+[2026-12-22T20:51:00.259+0500] {processor.py:186} INFO - Started process (PID=2777) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:51:00.259+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:51:00.261+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:00.261+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:51:00.268+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:51:00.289+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:00.289+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:51:00.299+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:00.299+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:51:00.302+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:00.302+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:51:00.348+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.099 seconds
+[2026-12-22T20:52:15.008+0500] {processor.py:186} INFO - Started process (PID=2853) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:52:15.008+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:52:15.011+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:15.010+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:52:15.018+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:52:15.040+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:15.040+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:52:15.050+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:15.050+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:52:15.053+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:15.053+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:52:15.101+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.104 seconds
+[2026-12-22T20:53:35.526+0500] {processor.py:186} INFO - Started process (PID=2921) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:53:35.527+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:53:35.529+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:35.529+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:53:35.536+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:53:35.558+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:35.558+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:53:35.567+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:35.567+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:53:35.571+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:35.571+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:53:35.620+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T20:54:15.158+0500] {processor.py:186} INFO - Started process (PID=2956) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:54:15.159+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:54:15.161+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:15.160+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:54:15.168+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:54:15.190+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:15.190+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:54:15.200+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:15.200+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:54:15.204+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:15.204+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:54:15.251+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T20:55:25.901+0500] {processor.py:186} INFO - Started process (PID=3019) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:55:25.902+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:55:25.904+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:25.904+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:55:25.911+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:55:25.932+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:25.932+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:55:25.943+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:25.943+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:55:25.946+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:55:25.946+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:55:25.994+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T20:56:40.011+0500] {processor.py:186} INFO - Started process (PID=3083) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:56:40.012+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:56:40.014+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:40.014+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:56:40.022+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:56:40.046+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:40.045+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:56:40.057+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:40.056+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:56:40.060+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:40.060+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:56:40.122+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.120 seconds
+[2026-12-22T20:57:52.795+0500] {processor.py:186} INFO - Started process (PID=3147) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:57:52.796+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:57:52.798+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:52.798+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:57:52.805+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:57:52.827+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:52.827+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:57:52.837+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:52.837+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:57:52.840+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:52.840+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:57:52.897+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.111 seconds
+[2026-12-22T20:59:05.958+0500] {processor.py:186} INFO - Started process (PID=3211) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:59:05.959+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T20:59:05.961+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:05.961+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:59:05.969+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T20:59:05.993+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:05.992+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T20:59:06.003+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:06.003+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T20:59:06.007+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:06.007+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T20:59:06.057+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.109 seconds
+[2026-12-22T21:00:20.472+0500] {processor.py:186} INFO - Started process (PID=3275) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:00:20.473+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:00:20.476+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:20.475+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:00:20.483+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:00:20.507+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:20.507+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:00:20.518+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:20.518+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:00:20.521+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:00:20.521+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:00:20.582+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.119 seconds
+[2026-12-22T21:01:31.855+0500] {processor.py:186} INFO - Started process (PID=3338) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:01:31.856+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:01:31.858+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:31.858+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:01:31.867+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:01:31.892+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:31.892+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:01:31.904+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:31.904+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:01:31.907+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:31.907+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:01:31.966+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.123 seconds
+[2026-12-22T21:02:12.048+0500] {processor.py:186} INFO - Started process (PID=3371) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:02:12.049+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:02:12.051+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:12.051+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:02:12.058+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:02:12.081+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:12.081+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:02:12.092+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:12.092+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:02:12.095+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:12.095+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:02:12.142+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.104 seconds
+[2026-12-22T21:03:21.624+0500] {processor.py:186} INFO - Started process (PID=3434) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:03:21.625+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:03:21.627+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:21.627+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:03:21.634+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:03:21.657+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:21.656+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:03:21.669+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:21.669+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:03:21.673+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:21.673+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:03:21.722+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.109 seconds
+[2026-12-22T21:04:03.451+0500] {processor.py:186} INFO - Started process (PID=3469) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:04:03.452+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:04:03.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:03.454+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:04:03.461+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:04:03.483+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:03.483+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:04:03.493+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:03.492+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:04:03.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:03.496+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:04:03.541+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.099 seconds
+[2026-12-22T21:05:15.184+0500] {processor.py:186} INFO - Started process (PID=3534) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:05:15.184+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:05:15.186+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:15.186+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:05:15.193+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:05:15.214+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:15.214+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:05:15.224+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:15.224+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:05:15.227+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:15.227+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:05:15.283+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.110 seconds
+[2026-12-22T21:06:23.177+0500] {processor.py:186} INFO - Started process (PID=3628) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:06:23.178+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:06:23.181+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:23.181+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:06:23.189+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:06:23.212+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:23.212+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:06:23.223+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:23.223+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:06:23.227+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:06:23.226+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:06:23.284+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.116 seconds
+[2026-12-22T21:07:30.320+0500] {processor.py:186} INFO - Started process (PID=3690) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:07:30.321+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:07:30.323+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:30.322+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:07:30.329+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:07:30.352+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:30.352+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:07:30.362+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:30.362+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:07:30.365+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:30.365+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:07:30.412+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T21:08:43.722+0500] {processor.py:186} INFO - Started process (PID=3754) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:08:43.723+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:08:43.725+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:43.725+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:08:43.733+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:08:43.756+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:43.756+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:08:43.767+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:43.767+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:08:43.771+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:43.771+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:08:43.829+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.117 seconds
+[2026-12-22T21:09:56.653+0500] {processor.py:186} INFO - Started process (PID=3818) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:09:56.654+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:09:56.656+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:56.655+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:09:56.662+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:09:56.684+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:56.684+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:09:56.694+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:56.694+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:09:56.697+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:56.697+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:09:56.751+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.107 seconds
+[2026-12-22T21:11:08.874+0500] {processor.py:186} INFO - Started process (PID=3882) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:11:08.874+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:11:08.877+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:08.877+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:11:08.886+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:11:08.910+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:08.910+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:11:08.921+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:08.921+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:11:08.924+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:08.924+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:11:08.985+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.122 seconds
+[2026-12-22T21:12:16.191+0500] {processor.py:186} INFO - Started process (PID=3944) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:12:16.192+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:12:16.194+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:16.194+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:12:16.202+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:12:16.226+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:16.226+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:12:16.237+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:16.237+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:12:16.240+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:16.240+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:12:16.287+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.106 seconds
+[2026-12-22T21:13:25.970+0500] {processor.py:186} INFO - Started process (PID=4007) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:13:25.971+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:13:25.972+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:25.972+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:13:25.979+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:13:26.003+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:26.003+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:13:26.014+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:26.014+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:13:26.018+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:13:26.018+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:13:26.064+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.104 seconds
+[2026-12-22T21:14:06.948+0500] {processor.py:186} INFO - Started process (PID=4040) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:14:06.949+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:14:06.951+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:06.951+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:14:06.958+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:14:06.980+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:06.979+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:14:06.990+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:06.989+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:14:06.993+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:06.993+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:14:07.040+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T21:15:20.961+0500] {processor.py:186} INFO - Started process (PID=4105) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:15:20.962+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:15:20.963+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:20.963+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:15:20.970+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:15:20.991+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:20.991+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:15:21.001+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:21.001+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:15:21.004+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:21.004+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:15:21.064+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.113 seconds
+[2026-12-22T21:16:31.982+0500] {processor.py:186} INFO - Started process (PID=4173) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:16:31.983+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:16:31.985+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:31.984+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:16:31.992+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:16:32.013+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:32.013+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:16:32.024+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:32.024+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:16:32.027+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:32.027+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:16:32.073+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.101 seconds
+[2026-12-22T21:17:49.721+0500] {processor.py:186} INFO - Started process (PID=4248) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:17:49.722+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:17:49.724+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:49.724+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:17:49.731+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:17:49.752+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:49.752+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:17:49.762+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:49.762+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:17:49.765+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:49.765+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:17:49.827+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.115 seconds
+[2026-12-22T21:19:05.850+0500] {processor.py:186} INFO - Started process (PID=4313) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:19:05.851+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:19:05.853+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:05.853+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:19:05.860+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:19:05.882+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:05.882+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:19:05.892+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:05.892+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:19:05.895+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:05.895+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:19:05.954+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.113 seconds
+[2026-12-22T21:20:19.039+0500] {processor.py:186} INFO - Started process (PID=4377) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:20:19.040+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:20:19.042+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:19.042+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:20:19.049+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:20:19.071+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:19.071+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:20:19.081+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:19.081+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:20:19.085+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:19.085+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:20:19.142+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.113 seconds
+[2026-12-22T21:21:30.081+0500] {processor.py:186} INFO - Started process (PID=4441) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:21:30.082+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:21:30.084+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:30.083+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:21:30.091+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:21:30.114+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:30.114+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:21:30.125+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:30.124+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:21:30.128+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:30.128+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:21:30.188+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.117 seconds
+[2026-12-22T21:22:46.882+0500] {processor.py:186} INFO - Started process (PID=4512) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:22:46.883+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:22:46.885+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:46.885+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:22:46.893+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:22:46.915+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:46.915+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:22:46.927+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:46.927+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:22:46.931+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:46.931+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:22:46.993+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.120 seconds
+[2026-12-22T21:23:56.487+0500] {processor.py:186} INFO - Started process (PID=4574) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:23:56.488+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:23:56.490+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:56.489+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:23:56.497+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:23:56.518+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:56.518+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:23:56.528+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:56.528+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:23:56.532+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:56.531+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:23:56.586+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.109 seconds
+[2026-12-22T21:25:10.482+0500] {processor.py:186} INFO - Started process (PID=4639) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:25:10.482+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:25:10.484+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:10.484+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:25:10.492+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:25:10.514+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:10.513+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:25:10.524+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:10.524+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:25:10.527+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:10.527+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:25:10.575+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2026-12-22T21:26:22.481+0500] {processor.py:186} INFO - Started process (PID=4761) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:26:22.482+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:26:22.485+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:22.484+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:26:22.494+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:26:22.552+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:22.552+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:26:22.563+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:22.563+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:26:22.566+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:22.566+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:26:22.625+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.155 seconds
+[2026-12-22T21:27:28.447+0500] {processor.py:186} INFO - Started process (PID=4938) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:27:28.448+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:27:28.450+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:28.450+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:27:28.459+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:27:28.482+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:28.482+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:27:28.493+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:28.493+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:27:28.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:28.496+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:27:28.555+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.119 seconds
+[2026-12-22T21:28:09.043+0500] {processor.py:186} INFO - Started process (PID=4972) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:28:09.044+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:28:09.046+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:09.046+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:28:09.053+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:28:09.075+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:09.075+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:28:09.085+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:09.085+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:28:09.088+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:09.088+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:28:09.136+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T21:29:21.922+0500] {processor.py:186} INFO - Started process (PID=5036) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:29:21.923+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:29:21.925+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:21.924+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:29:21.932+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:29:21.955+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:21.955+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:29:21.965+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:21.965+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:29:21.969+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:29:21.968+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:29:22.020+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.108 seconds
+[2026-12-22T21:30:35.230+0500] {processor.py:186} INFO - Started process (PID=5100) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:30:35.231+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:30:35.233+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:35.233+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:30:35.240+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:30:35.263+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:35.263+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:30:35.273+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:35.273+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:30:35.276+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:35.276+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:30:35.335+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.115 seconds
+[2026-12-22T21:31:50.619+0500] {processor.py:186} INFO - Started process (PID=5166) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:31:50.620+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:31:50.622+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:50.622+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:31:50.629+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:31:50.653+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:50.653+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:31:50.664+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:50.664+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:31:50.668+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:50.668+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:31:50.727+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.118 seconds
+[2026-12-22T21:33:01.229+0500] {processor.py:186} INFO - Started process (PID=5229) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:33:01.230+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:33:01.232+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:01.232+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:33:01.239+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:33:01.260+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:01.260+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:33:01.270+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:01.270+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:33:01.274+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:01.274+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:33:01.330+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.111 seconds
+[2026-12-22T21:34:15.407+0500] {processor.py:186} INFO - Started process (PID=5293) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:15.408+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:34:15.410+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:15.410+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:15.417+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:15.440+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:15.440+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:34:15.451+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:15.451+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:34:15.455+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:15.455+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:34:15.516+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.119 seconds
+[2026-12-22T21:34:54.519+0500] {processor.py:186} INFO - Started process (PID=5326) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:54.520+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:34:54.522+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:54.522+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:54.530+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:34:54.552+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:54.552+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:34:54.562+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:54.562+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:34:54.565+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:54.565+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:34:54.623+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.113 seconds
+[2026-12-22T21:36:04.993+0500] {processor.py:186} INFO - Started process (PID=5389) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:36:04.994+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:36:04.996+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:04.996+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:36:05.005+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:36:05.030+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:05.030+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:36:05.042+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:05.042+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:36:05.046+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:05.046+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:36:05.111+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.129 seconds
+[2026-12-22T21:37:22.351+0500] {processor.py:186} INFO - Started process (PID=5482) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:37:22.351+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:37:22.354+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:22.354+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:37:22.361+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:37:22.383+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:22.383+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:37:22.393+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:22.393+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:37:22.396+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:22.396+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:37:22.457+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.117 seconds
+[2026-12-22T21:38:31.320+0500] {processor.py:186} INFO - Started process (PID=5544) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:38:31.320+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:38:31.322+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:31.322+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:38:31.329+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:38:31.352+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:31.352+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:38:31.362+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:31.362+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:38:31.366+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:31.365+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:38:31.412+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.102 seconds
+[2026-12-22T21:39:10.046+0500] {processor.py:186} INFO - Started process (PID=5578) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:39:10.047+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:39:10.049+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:10.048+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:39:10.056+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:39:10.077+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:10.077+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:39:10.087+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:10.087+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:39:10.090+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:10.090+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:39:10.146+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.110 seconds
+[2026-12-22T21:40:21.890+0500] {processor.py:186} INFO - Started process (PID=5641) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:40:21.891+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:40:21.892+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:21.892+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:40:21.899+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:40:21.921+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:21.921+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:40:21.931+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:21.931+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:40:21.934+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:40:21.934+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:40:21.980+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T21:41:32.916+0500] {processor.py:186} INFO - Started process (PID=5704) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:41:32.916+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:41:32.918+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:32.918+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:41:32.925+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:41:32.947+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:32.947+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:41:32.958+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:32.958+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:41:32.961+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:32.961+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:41:33.006+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.100 seconds
+[2026-12-22T21:42:12.379+0500] {processor.py:186} INFO - Started process (PID=5738) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:42:12.380+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2026-12-22T21:42:12.382+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:12.382+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:42:12.390+0500] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py
+[2026-12-22T21:42:12.412+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:12.412+0500] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-12-22T21:42:12.422+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:12.422+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2026-12-22T21:42:12.425+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:12.425+0500] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2026-12-22T21:42:12.486+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/example_xcomargs.py took 0.117 seconds

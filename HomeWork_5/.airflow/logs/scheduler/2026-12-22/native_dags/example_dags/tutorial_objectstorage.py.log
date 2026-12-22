@@ -1,0 +1,1280 @@
+[2026-12-22T20:25:26.526+0500] {processor.py:186} INFO - Started process (PID=905) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:25:26.527+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:25:26.529+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:26.528+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:25:26.534+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:25:26.531+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:25:26.535+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:25:26.582+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.066 seconds
+[2026-12-22T20:26:58.080+0500] {processor.py:186} INFO - Started process (PID=974) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:26:58.081+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:26:58.083+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:58.083+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:26:58.086+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:26:58.085+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:26:58.087+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:26:58.125+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.054 seconds
+[2026-12-22T20:27:57.122+0500] {processor.py:186} INFO - Started process (PID=1118) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:27:57.123+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:27:57.125+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:57.125+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:27:57.128+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:27:57.127+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:27:57.129+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:27:57.171+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.058 seconds
+[2026-12-22T20:29:18.102+0500] {processor.py:186} INFO - Started process (PID=1302) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:29:18.103+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:29:18.105+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:18.105+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:29:18.108+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:29:18.107+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:29:18.109+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:29:18.158+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.065 seconds
+[2026-12-22T20:30:31.031+0500] {processor.py:186} INFO - Started process (PID=1367) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:30:31.031+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:30:31.033+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:31.033+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:30:31.037+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:30:31.036+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:30:31.037+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:30:31.089+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T20:31:42.618+0500] {processor.py:186} INFO - Started process (PID=1432) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:31:42.619+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:31:42.621+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:42.621+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:31:42.624+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:31:42.623+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:31:42.625+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:31:42.671+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.063 seconds
+[2026-12-22T20:32:57.416+0500] {processor.py:186} INFO - Started process (PID=1508) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:32:57.417+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:32:57.419+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:57.419+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:32:57.422+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:32:57.421+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:32:57.423+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:32:57.469+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.063 seconds
+[2026-12-22T20:34:13.173+0500] {processor.py:186} INFO - Started process (PID=1573) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:34:13.174+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:34:13.176+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:13.176+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:34:13.180+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:34:13.179+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:34:13.181+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:34:13.231+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T20:35:26.464+0500] {processor.py:186} INFO - Started process (PID=1670) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:35:26.465+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:35:26.467+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:26.467+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:35:26.470+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:35:26.469+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:35:26.471+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:35:26.506+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T20:36:36.811+0500] {processor.py:186} INFO - Started process (PID=1737) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:36:36.812+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:36:36.814+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:36.814+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:36:36.818+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:36:36.817+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:36:36.818+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:36:36.854+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T20:37:46.658+0500] {processor.py:186} INFO - Started process (PID=1812) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:37:46.658+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:37:46.661+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:46.660+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:37:46.664+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:37:46.663+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:37:46.664+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:37:46.701+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-12-22T20:39:07.707+0500] {processor.py:186} INFO - Started process (PID=1905) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:39:07.708+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:39:07.710+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:07.709+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:39:07.713+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:39:07.712+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:39:07.714+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:39:07.751+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.055 seconds
+[2026-12-22T20:40:19.775+0500] {processor.py:186} INFO - Started process (PID=1983) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:40:19.776+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:40:19.778+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:19.778+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:40:19.782+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:40:19.781+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:40:19.783+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:40:19.832+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.067 seconds
+[2026-12-22T20:41:28.493+0500] {processor.py:186} INFO - Started process (PID=2179) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:41:28.494+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:41:28.496+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:28.495+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:41:28.499+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:41:28.498+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:41:28.500+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:41:28.550+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.066 seconds
+[2026-12-22T20:42:38.932+0500] {processor.py:186} INFO - Started process (PID=2253) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:42:38.933+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:42:38.935+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:38.935+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:42:38.940+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:42:38.939+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:42:38.941+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:42:38.990+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.070 seconds
+[2026-12-22T20:43:49.804+0500] {processor.py:186} INFO - Started process (PID=2326) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:43:49.805+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:43:49.807+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:49.806+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:43:49.810+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:43:49.809+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:43:49.810+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:43:49.857+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.063 seconds
+[2026-12-22T20:45:01.167+0500] {processor.py:186} INFO - Started process (PID=2398) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:45:01.167+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:45:01.170+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:01.169+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:45:01.174+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:45:01.173+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:45:01.175+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:45:01.230+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.076 seconds
+[2026-12-22T20:46:13.883+0500] {processor.py:186} INFO - Started process (PID=2472) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:46:13.883+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:46:13.886+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:13.885+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:46:13.889+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:46:13.888+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:46:13.890+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:46:13.927+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.055 seconds
+[2026-12-22T20:47:25.516+0500] {processor.py:186} INFO - Started process (PID=2552) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:47:25.517+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:47:25.519+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:25.519+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:47:25.522+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:47:25.521+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:47:25.523+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:47:25.573+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T20:48:36.807+0500] {processor.py:186} INFO - Started process (PID=2629) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:48:36.808+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:48:36.810+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:36.810+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:48:36.814+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:48:36.813+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:48:36.814+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:48:36.863+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.065 seconds
+[2026-12-22T20:49:53.035+0500] {processor.py:186} INFO - Started process (PID=2703) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:49:53.036+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:49:53.038+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:53.038+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:49:53.042+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:49:53.041+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:49:53.043+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:49:53.075+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.049 seconds
+[2026-12-22T20:51:02.974+0500] {processor.py:186} INFO - Started process (PID=2780) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:51:02.975+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:51:02.976+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:02.976+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:51:02.980+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:51:02.979+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:51:02.980+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:51:03.016+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T20:52:18.352+0500] {processor.py:186} INFO - Started process (PID=2856) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:52:18.353+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:52:18.355+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:18.355+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:52:18.358+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:52:18.357+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:52:18.359+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:52:18.399+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.056 seconds
+[2026-12-22T20:53:39.225+0500] {processor.py:186} INFO - Started process (PID=2925) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:53:39.226+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:53:39.228+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:39.227+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:53:39.231+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:53:39.230+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:53:39.231+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:53:39.292+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.076 seconds
+[2026-12-22T20:54:53.665+0500] {processor.py:186} INFO - Started process (PID=2989) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:54:53.666+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:54:53.668+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:53.668+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:54:53.671+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:54:53.670+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:54:53.672+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:54:53.717+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.062 seconds
+[2026-12-22T20:56:05.414+0500] {processor.py:186} INFO - Started process (PID=3052) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:56:05.415+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:56:05.416+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:05.416+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:56:05.420+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:56:05.419+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:56:05.420+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:56:05.452+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.048 seconds
+[2026-12-22T20:57:17.586+0500] {processor.py:186} INFO - Started process (PID=3116) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:57:17.587+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:57:17.589+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:17.589+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:57:17.592+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:57:17.591+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:57:17.593+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:57:17.630+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-12-22T20:58:30.288+0500] {processor.py:186} INFO - Started process (PID=3180) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:58:30.289+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:58:30.292+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:30.291+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:58:30.296+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:58:30.294+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:58:30.296+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:58:30.355+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.077 seconds
+[2026-12-22T20:59:43.036+0500] {processor.py:186} INFO - Started process (PID=3244) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:59:43.037+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T20:59:43.040+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:43.039+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:59:43.044+0500] {logging_mixin.py:190} INFO - [2026-12-22T20:59:43.043+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T20:59:43.045+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T20:59:43.092+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.067 seconds
+[2026-12-22T21:01:01.614+0500] {processor.py:186} INFO - Started process (PID=3310) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:01:01.615+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:01:01.617+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:01.617+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:01:01.621+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:01:01.620+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:01:01.622+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:01:01.670+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.067 seconds
+[2026-12-22T21:02:16.411+0500] {processor.py:186} INFO - Started process (PID=3375) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:02:16.412+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:02:16.415+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:16.414+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:02:16.418+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:02:16.417+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:02:16.419+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:02:16.467+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.065 seconds
+[2026-12-22T21:03:26.823+0500] {processor.py:186} INFO - Started process (PID=3438) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:03:26.823+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:03:26.826+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:26.825+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:03:26.829+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:03:26.828+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:03:26.830+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:03:26.882+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.069 seconds
+[2026-12-22T21:04:43.132+0500] {processor.py:186} INFO - Started process (PID=3504) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:04:43.133+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:04:43.135+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:43.135+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:04:43.139+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:04:43.138+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:04:43.140+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:04:43.189+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T21:05:51.654+0500] {processor.py:186} INFO - Started process (PID=3572) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:05:51.655+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:05:51.657+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:51.657+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:05:51.660+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:05:51.659+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:05:51.661+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:05:51.696+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.051 seconds
+[2026-12-22T21:07:01.464+0500] {processor.py:186} INFO - Started process (PID=3662) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:07:01.465+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:07:01.467+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:01.467+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:07:01.470+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:07:01.469+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:07:01.471+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:07:01.523+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T21:08:08.864+0500] {processor.py:186} INFO - Started process (PID=3724) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:08:08.865+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:08:08.867+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:08.867+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:08:08.870+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:08:08.869+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:08:08.871+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:08:08.919+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.065 seconds
+[2026-12-22T21:09:24.448+0500] {processor.py:186} INFO - Started process (PID=3789) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:09:24.448+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:09:24.450+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:24.450+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:09:24.454+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:09:24.453+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:09:24.454+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:09:24.496+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.058 seconds
+[2026-12-22T21:10:33.872+0500] {processor.py:186} INFO - Started process (PID=3851) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:10:33.873+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:10:33.875+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:33.875+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:10:33.878+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:10:33.877+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:10:33.879+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:10:33.914+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:11:43.083+0500] {processor.py:186} INFO - Started process (PID=3914) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:11:43.084+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:11:43.086+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:43.086+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:11:43.089+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:11:43.088+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:11:43.090+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:11:43.122+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.049 seconds
+[2026-12-22T21:12:55.191+0500] {processor.py:186} INFO - Started process (PID=3978) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:12:55.192+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:12:55.194+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:55.194+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:12:55.198+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:12:55.197+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:12:55.198+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:12:55.245+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.062 seconds
+[2026-12-22T21:14:10.867+0500] {processor.py:186} INFO - Started process (PID=4043) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:14:10.868+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:14:10.870+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:10.869+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:14:10.873+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:14:10.872+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:14:10.874+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:14:10.924+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.066 seconds
+[2026-12-22T21:15:24.119+0500] {processor.py:186} INFO - Started process (PID=4108) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:15:24.120+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:15:24.122+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:24.121+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:15:24.125+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:15:24.124+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:15:24.126+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:15:24.161+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:16:35.852+0500] {processor.py:186} INFO - Started process (PID=4176) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:16:35.853+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:16:35.855+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:35.855+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:16:35.858+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:16:35.857+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:16:35.859+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:16:35.906+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.064 seconds
+[2026-12-22T21:17:53.584+0500] {processor.py:186} INFO - Started process (PID=4251) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:17:53.585+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:17:53.587+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:53.587+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:17:53.591+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:17:53.590+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:17:53.592+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:17:53.642+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.068 seconds
+[2026-12-22T21:19:09.173+0500] {processor.py:186} INFO - Started process (PID=4316) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:19:09.174+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:19:09.176+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:09.176+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:19:09.179+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:19:09.178+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:19:09.180+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:19:09.228+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.064 seconds
+[2026-12-22T21:20:22.191+0500] {processor.py:186} INFO - Started process (PID=4380) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:20:22.192+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:20:22.194+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:22.194+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:20:22.197+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:20:22.196+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:20:22.198+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:20:22.247+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.066 seconds
+[2026-12-22T21:21:33.939+0500] {processor.py:186} INFO - Started process (PID=4444) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:21:33.940+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:21:33.942+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:33.942+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:21:33.946+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:21:33.945+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:21:33.947+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:21:34.002+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.075 seconds
+[2026-12-22T21:22:49.856+0500] {processor.py:186} INFO - Started process (PID=4515) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:22:49.857+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:22:49.859+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:49.859+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:22:49.862+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:22:49.861+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:22:49.863+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:22:49.900+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.054 seconds
+[2026-12-22T21:23:59.964+0500] {processor.py:186} INFO - Started process (PID=4577) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:23:59.965+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:23:59.967+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:59.966+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:23:59.970+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:23:59.969+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:23:59.971+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:24:00.006+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:25:13.560+0500] {processor.py:186} INFO - Started process (PID=4642) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:25:13.561+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:25:13.562+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:13.562+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:25:13.566+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:25:13.565+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:25:13.566+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:25:13.615+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.065 seconds
+[2026-12-22T21:26:26.173+0500] {processor.py:186} INFO - Started process (PID=4764) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:26:26.174+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:26:26.175+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:26.175+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:26:26.179+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:26:26.178+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:26:26.180+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:26:26.226+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.063 seconds
+[2026-12-22T21:27:32.351+0500] {processor.py:186} INFO - Started process (PID=4941) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:27:32.352+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:27:32.354+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:32.354+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:27:32.357+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:27:32.356+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:27:32.358+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:27:32.396+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.055 seconds
+[2026-12-22T21:28:47.627+0500] {processor.py:186} INFO - Started process (PID=5006) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:28:47.628+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:28:47.630+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:47.630+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:28:47.634+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:28:47.633+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:28:47.634+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:28:47.678+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.060 seconds
+[2026-12-22T21:30:00.727+0500] {processor.py:186} INFO - Started process (PID=5070) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:30:00.728+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:30:00.730+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:00.730+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:30:00.734+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:30:00.733+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:30:00.734+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:30:00.770+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:31:14.430+0500] {processor.py:186} INFO - Started process (PID=5135) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:31:14.431+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:31:14.433+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:14.433+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:31:14.436+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:31:14.435+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:31:14.437+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:31:14.472+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:32:28.627+0500] {processor.py:186} INFO - Started process (PID=5200) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:32:28.628+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:32:28.630+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:28.630+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:32:28.633+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:32:28.632+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:32:28.634+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:32:28.670+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.052 seconds
+[2026-12-22T21:33:37.914+0500] {processor.py:186} INFO - Started process (PID=5262) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:33:37.915+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:33:37.917+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:37.917+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:33:37.920+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:33:37.919+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:33:37.921+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:33:37.957+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-12-22T21:34:57.660+0500] {processor.py:186} INFO - Started process (PID=5329) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:34:57.661+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:34:57.663+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:57.663+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:34:57.666+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:34:57.665+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:34:57.667+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:34:57.714+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.063 seconds
+[2026-12-22T21:36:07.049+0500] {processor.py:186} INFO - Started process (PID=5392) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:36:07.050+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:36:07.052+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:07.052+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:36:07.056+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:36:07.055+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:36:07.056+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:36:07.091+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.051 seconds
+[2026-12-22T21:37:25.340+0500] {processor.py:186} INFO - Started process (PID=5485) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:37:25.341+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:37:25.343+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:25.343+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:37:25.346+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:37:25.345+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:37:25.347+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:37:25.383+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.053 seconds
+[2026-12-22T21:38:34.736+0500] {processor.py:186} INFO - Started process (PID=5547) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:38:34.737+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:38:34.739+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:34.739+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:38:34.743+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:38:34.742+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:38:34.743+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:38:34.793+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.066 seconds
+[2026-12-22T21:39:45.436+0500] {processor.py:186} INFO - Started process (PID=5610) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:39:45.437+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:39:45.439+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:45.439+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:39:45.443+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:39:45.442+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:39:45.443+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:39:45.489+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.062 seconds
+[2026-12-22T21:41:01.056+0500] {processor.py:186} INFO - Started process (PID=5675) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:41:01.057+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:41:01.058+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:01.058+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:41:01.062+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:41:01.061+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:41:01.063+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:41:01.109+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.062 seconds
+[2026-12-22T21:42:15.154+0500] {processor.py:186} INFO - Started process (PID=5741) to work on /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:42:15.155+0500] {processor.py:914} INFO - Processing file /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-12-22T21:42:15.157+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:15.156+0500] {dagbag.py:588} INFO - Filling up the DagBag from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:42:15.160+0500] {logging_mixin.py:190} INFO - [2026-12-22T21:42:15.159+0500] {dagbag.py:387} ERROR - Failed to import: /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+Traceback (most recent call last):
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py", line 46, in <module>
+    base = ObjectStoragePath("s3://aws_default@airflow-tutorial-data/")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 238, in __call__
+    inst = cls.__new__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/upath/core.py", line 559, in __new__
+    raise _IncompatibleProtocolError(msg)
+TypeError: ObjectStoragePath(...) detected protocol s3 which is incompatible with ObjectStoragePath.
+[2026-12-22T21:42:15.161+0500] {processor.py:927} WARNING - No viable dags retrieved from /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-12-22T21:42:15.196+0500] {processor.py:208} INFO - Processing /home/wilfred/projects/mlops_hw5/.venv/lib/python3.11/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.051 seconds
